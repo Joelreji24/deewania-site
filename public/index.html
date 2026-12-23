@@ -1,0 +1,1664 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deewania Estate Agency &amp; Building Construction | مركز الديوانية العقاري والإنشاءات — Kingdom of Bahrain | مملكة البحرين</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            surface: "#FFFFFF",
+            alabaster: "#F8FAFC",
+            ink: "#08111E",
+            royal: { DEFAULT: "#0B356E", hover: "#07254E" },
+            bronze: { DEFAULT: "#C6A15B", soft: "#F7F2E8" },
+            hairline: "#E2E8F0",
+            muted: "#475569",
+          },
+          fontFamily: {
+            en: ['"Plus Jakarta Sans"', "system-ui", "sans-serif"],
+            serif: ['"Cormorant Garamond"', "Georgia", "serif"],
+            ar: ['"IBM Plex Sans Arabic"', "system-ui", "sans-serif"],
+          },
+        },
+      },
+    };
+  </script>
+  <style id="deewania-font-color-combo">
+    :root {
+      --font-en-black: #08111E;
+      --font-en-pure: #000000;
+      --font-ar-darkblue: #0B356E;
+      --font-ar-deep: #092C5C;
+      --font-muted: #475569;
+      --font-accent: #C6A15B;
+    }
+    .en-text, .en-display { font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif; color: var(--font-en-black); }
+    .ar-text { font-family: "IBM Plex Sans Arabic", system-ui, -apple-system, sans-serif; color: var(--font-ar-darkblue); }
+    .text-muted { color: var(--font-muted); }
+    .text-accent-gold { color: var(--font-accent); }
+  </style>
+  <style>
+    @property --border-angle { syntax: "<angle>"; initial-value: 0deg; inherits: false; }
+    @keyframes headerFadeIn { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes borderLightSpin { to { --border-angle: 360deg; } }
+    @keyframes darkSuddenPulse {
+      0%, 66% { border-color: #08111E; box-shadow: 0 0 0 0 rgba(8, 17, 30, 0.25), inset 0 0 4px rgba(8, 17, 30, 0.35); filter: brightness(0.75); }
+      68% { border-color: #020617; box-shadow: 0 0 18px 2px rgba(11, 53, 110, 0.75), 0 0 28px 4px rgba(198, 161, 91, 0.65), inset 0 0 8px rgba(255, 255, 255, 0.35); filter: brightness(1.45); }
+      74% { border-color: #020617; box-shadow: 0 0 16px 2px rgba(11, 53, 110, 0.65), 0 0 24px 3px rgba(198, 161, 91, 0.5), inset 0 0 6px rgba(255, 255, 255, 0.2); filter: brightness(1.3); }
+      76%, 100% { border-color: #08111E; box-shadow: 0 0 0 0 rgba(8, 17, 30, 0.25), inset 0 0 4px rgba(8, 17, 30, 0.35); filter: brightness(0.75); }
+    }
+    .header-enter { animation: headerFadeIn 0.45s cubic-bezier(0.22, 1, 0.36, 1) both; }
+    .brand-link .brand-frame { transition: border-color 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease; }
+    .brand-link:hover .brand-frame { border-color: #C6A15B; background-color: #F7F2E8; box-shadow: 0 6px 16px -6px rgba(11, 53, 110, 0.18); }
+    .brand-link .brand-title-en { position: relative; transition: color 0.25s ease; }
+    .brand-link .brand-title-en::after { content: ""; position: absolute; left: 0; bottom: -2px; width: 0; height: 1.5px; background: linear-gradient(90deg, #08111E, #C6A15B); transition: width 0.28s cubic-bezier(0.22, 1, 0.36, 1); }
+    .brand-link:hover .brand-title-en { color: #000000; }
+    .brand-link:hover .brand-title-en::after { width: 100%; }
+    .brand-link .brand-title-ar { transition: color 0.25s ease, opacity 0.25s ease; }
+    .brand-link:hover .brand-title-ar { color: #07254E; }
+    .border-light-box { position: relative; border-radius: 1rem; border: 1.5px solid #08111E; padding: 2px; background: conic-gradient(from var(--border-angle), #08111E 0deg, #1E293B 265deg, #0B356E 315deg, #C6A15B 340deg, #FFFFFF 352deg, #08111E 360deg); animation: borderLightSpin 4.5s linear infinite, darkSuddenPulse 3.6s linear infinite; }
+    .hero-light-frame { position: relative; border-radius: 1rem; border: 1.5px solid #08111E; background-color: #F8FAFC; animation: darkSuddenPulse 3.6s linear infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .header-enter, .brand-link .brand-frame, .brand-link .brand-title-en, .brand-link .brand-title-en::after, .brand-link .brand-title-ar, .border-light-box, .hero-light-frame { animation: none !important; transition: none !important; filter: none !important; }
+    }
+  </style>
+  <style id="deewania-premium-overrides">
+    :root { color-scheme: light; }
+    html { scroll-behavior: smooth; }
+    body { background: #ffffff; }
+    .border-light-box, .hero-light-frame { animation: none !important; filter: none !important; }
+    .tx-filter-btn[aria-pressed="true"], .type-filter-btn[aria-pressed="true"] { background: #0b356e !important; border-color: #0b356e !important; color: #ffffff !important; }
+    .portal-tab-btn[aria-selected="true"] { background: #0b356e; border-color: #0b356e; color: #ffffff; }
+    a, button { -webkit-tap-highlight-color: transparent; }
+    a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid rgba(198, 161, 91, 0.65); outline-offset: 3px; }
+    .official-logo { object-fit: contain; }
+    .dw-new-highlight { box-shadow: 0 0 0 3px rgba(198, 161, 91, 0.85), 0 14px 32px rgba(11, 53, 110, 0.22) !important; }
+  </style>
+  <style id="deewania-lively-cards-buttons">
+    :root { --deewania-navy: #0B356E; --deewania-navy-deep: #07254E; --deewania-gold: #C6A15B; --deewania-gold-light: #F3E4C3; --deewania-blue: #426A9A; }
+    .rounded-2xl.border, .rounded-xl.border, .hero-light-frame, .border-light-box {
+      border: 1px solid transparent !important;
+      background: linear-gradient(var(--card-surface, #FFFFFF), var(--card-surface, #FFFFFF)) padding-box, linear-gradient(135deg, rgba(11,53,110,.72), rgba(66,106,154,.42) 42%, rgba(198,161,91,.9)) border-box !important;
+      box-shadow: 0 8px 24px rgba(11,53,110,.07);
+      transition: transform .25s ease, box-shadow .25s ease, background .25s ease;
+    }
+    .rounded-2xl.border.bg-alabaster, .rounded-xl.border.bg-alabaster { --card-surface: #F8FAFC; }
+    .rounded-2xl.border.bg-surface, .rounded-xl.border.bg-surface { --card-surface: #FFFFFF; }
+    button, a[class*="bg-royal"], a[class*="border-royal"] { transition: color .2s ease, background-color .2s ease, border-color .2s ease, box-shadow .2s ease, transform .2s ease; }
+    button:hover:not(:disabled), a[class*="bg-royal"]:hover, a[class*="border-royal"]:hover { filter: brightness(1.08); box-shadow: 0 7px 18px rgba(11,53,110,.18), 0 2px 8px rgba(198,161,91,.16); }
+    button:active:not(:disabled), a[class*="bg-royal"]:active, a[class*="border-royal"]:active { transform: translateY(1px) scale(.985); filter: brightness(.94); }
+    button:disabled { cursor: not-allowed; opacity: .55; }
+    .tx-filter-btn[aria-pressed="false"], .type-filter-btn[aria-pressed="false"] { background: #FFFFFF; border-color: #D8DFE9; color: #08111E; }
+  </style>
+  <style id="deewania-red-hover-glow">
+    .rounded-2xl.border:hover, .rounded-xl.border:hover, .hero-light-frame:hover, .border-light-box:hover {
+      background: linear-gradient(var(--card-surface, #FFFFFF), var(--card-surface, #FFFFFF)) padding-box, linear-gradient(120deg, #26040B 0%, #650B1A 22%, #B3132B 48%, #3A0712 72%, #8F1024 100%) border-box !important;
+      background-size: 100% 100%, 260% 260% !important;
+      border: 1px solid transparent !important;
+      animation: dwRedBorderPulse 2.8s ease-in-out infinite !important;
+      box-shadow: 0 14px 36px rgba(10, 3, 8, .28), 0 0 0 1px rgba(179, 19, 43, .42), 0 0 14px rgba(143, 16, 36, .48), 0 0 28px rgba(179, 19, 43, .28), inset 0 0 12px rgba(101, 11, 26, .08) !important;
+      transform: translateY(-4px);
+    }
+    @keyframes dwRedBorderPulse { 0%, 100% { background-position: 0 0, 0% 50%; filter: brightness(.92); } 50% { background-position: 0 0, 100% 50%; filter: brightness(1.18); } }
+    .dw-reveal { opacity: 0; transform: translate3d(0, 30px, 0) scale(.99); filter: blur(3px); transition: opacity .75s cubic-bezier(.2,.7,.2,1), transform .75s cubic-bezier(.2,.7,.2,1), filter .75s ease; transition-delay: var(--dw-delay, 0ms); }
+    .dw-reveal.dw-visible { opacity: 1; transform: none; filter: none; }
+  </style>
+</head>
+<body class="bg-surface text-ink antialiased selection:bg-royal/15 selection:text-ink overflow-x-hidden">
+  <div class="h-1 w-full bg-gradient-to-r from-royal via-bronze to-royal"></div>
+
+  <header class="sticky top-0 z-40 bg-surface/95 backdrop-blur-md border-b border-hairline shadow-[0_1px_12px_-4px_rgba(8,17,30,0.08)]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4 header-enter">
+      <div class="flex items-center gap-4 sm:gap-6 min-w-0 shrink-0">
+        <a href="#top" class="brand-link group flex items-center gap-2.5 min-w-0 shrink-0 focus:outline-none">
+          <span class="brand-frame w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-surface border border-hairline p-1 flex items-center justify-center shrink-0">
+            <img src="Deewania estate Agency 1.jpg" alt="Deewania Estate Agency &amp; Building Construction | مركز الديوانية العقاري والإنشاءات" class="w-full h-full official-logo" onerror="this.onerror=null;this.src='https://placehold.co/96x96/FFFFFF/0B356E?text=DEA';" />
+          </span>
+          <span class="flex flex-col leading-tight min-w-0">
+            <span class="brand-title-en en-text text-xs sm:text-sm font-extrabold text-ink truncate">Deewania Estate Agency &amp; Building Construction</span>
+            <span class="brand-title-ar ar-text text-xs sm:text-sm font-bold text-royal truncate">مركز الديوانية العقاري والإنشاءات</span>
+          </span>
+        </a>
+
+        <span class="hidden md:block h-8 w-px bg-gradient-to-b from-transparent via-bronze/60 to-transparent shrink-0" aria-hidden="true"></span>
+
+        <a href="#services" class="brand-link group hidden sm:flex items-center gap-2.5 min-w-0 shrink-0 focus:outline-none">
+          <span class="brand-frame w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-surface border border-hairline p-1 flex items-center justify-center shrink-0">
+            <img src="deewania-car-rental.jpeg" alt="Deewania Car Rental | الديوانية لتأجير السيارات" class="w-full h-full official-logo" onerror="this.onerror=null;this.src='https://placehold.co/96x96/FFFFFF/0B356E?text=DCR';" />
+          </span>
+          <span class="flex flex-col leading-tight min-w-0">
+            <span class="brand-title-en en-text text-xs sm:text-sm font-extrabold text-ink truncate">Deewania Car Rental</span>
+            <span class="brand-title-ar ar-text text-xs sm:text-sm font-bold text-royal truncate">الديوانية لتأجير السيارات</span>
+          </span>
+        </a>
+      </div>
+
+      <nav aria-label="Primary Navigation | القائمة الرئيسية" class="hidden xl:flex items-center gap-6 text-xs font-semibold text-muted">
+        <a href="#metrics" class="hover:text-royal transition-colors flex flex-col items-center leading-tight"><span class="en-text">Overview</span><span class="ar-text font-medium">نظرة عامة</span></a>
+        <a href="#properties" class="hover:text-royal transition-colors flex flex-col items-center leading-tight"><span class="en-text">Properties</span><span class="ar-text font-medium">العقارات</span></a>
+        <a href="#services" class="hover:text-royal transition-colors flex flex-col items-center leading-tight"><span class="en-text">Services</span><span class="ar-text font-medium">الخدمات</span></a>
+        <a href="#media" class="hover:text-royal transition-colors flex flex-col items-center leading-tight"><span class="en-text">Portfolio &amp; Video</span><span class="ar-text font-medium">الملف والفيديو</span></a>
+        <a href="#contact" class="hover:text-royal transition-colors flex flex-col items-center leading-tight"><span class="en-text">Contact</span><span class="ar-text font-medium">تواصل معنا</span></a>
+      </nav>
+
+      <div class="flex items-center gap-2.5 shrink-0">
+        <button type="button" id="header-login-btn" class="hidden sm:inline-flex flex-col items-center justify-center px-4 py-2 rounded-xl bg-royal hover:bg-royal-hover text-white text-[11px] font-semibold leading-tight transition-colors">
+          <span id="header-login-en" class="en-text text-white">Deewania Login</span>
+          <span id="header-login-ar" class="ar-text text-white/95 font-medium">دخول الديوانية</span>
+        </button>
+
+        <button id="mobile-menu-btn" type="button" class="xl:hidden p-2.5 rounded-xl border border-hairline text-ink hover:bg-alabaster transition-colors" aria-label="Toggle Menu | فتح القائمة" aria-expanded="false">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden xl:hidden border-t border-hairline bg-surface px-4 py-3 space-y-1.5">
+      <a href="#metrics" class="mobile-link flex items-center justify-between px-3 py-2.5 rounded-xl hover:bg-alabaster text-xs font-semibold text-ink"><span class="en-text">Overview</span><span class="ar-text text-royal">نظرة عامة</span></a>
+      <a href="#properties" class="mobile-link flex items-center justify-between px-3 py-2.5 rounded-xl hover:bg-alabaster text-xs font-semibold text-ink"><span class="en-text">Properties</span><span class="ar-text text-royal">العقارات</span></a>
+      <a href="#services" class="mobile-link flex items-center justify-between px-3 py-2.5 rounded-xl hover:bg-alabaster text-xs font-semibold text-ink"><span class="en-text">Services</span><span class="ar-text text-royal">الخدمات</span></a>
+      <a href="#media" class="mobile-link flex items-center justify-between px-3 py-2.5 rounded-xl hover:bg-alabaster text-xs font-semibold text-ink"><span class="en-text">Portfolio &amp; Video</span><span class="ar-text text-royal">الملف والفيديو</span></a>
+      <a href="#contact" class="mobile-link flex items-center justify-between px-3 py-2.5 rounded-xl hover:bg-alabaster text-xs font-semibold text-ink"><span class="en-text">Contact</span><span class="ar-text text-royal">تواصل معنا</span></a>
+      <button type="button" id="mobile-login-btn" class="w-full flex items-center justify-between px-3 py-2.5 rounded-xl bg-royal text-white text-xs font-bold">
+        <span class="en-text text-white">Deewania Login</span>
+        <span class="ar-text text-white/95">دخول الديوانية</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="bg-surface border-b border-hairline">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <div class="lg:col-span-7 space-y-6">
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-3.5 border-b border-hairline">
+              <div class="flex items-center gap-2.5"><span class="inline-block w-[3px] h-5 bg-bronze" aria-hidden="true"></span><span class="en-text text-sm sm:text-base font-medium text-ink">Kingdom of Bahrain</span></div>
+              <span class="ar-text text-sm sm:text-base font-semibold text-royal">مملكة البحرين</span>
+            </div>
+
+            <div class="space-y-2.5 pb-4 border-b border-hairline">
+              <h1 class="en-text text-2xl sm:text-3xl font-extrabold text-ink tracking-tight leading-snug">Deewania Estate Agency &amp; Building Construction</h1>
+              <p class="ar-text text-3xl sm:text-4xl lg:text-[2.75rem] font-extrabold text-royal leading-[1.35] text-right">مركز الديوانية العقاري والإنشاءات</p>
+            </div>
+
+            <div class="rounded-2xl border border-hairline bg-alabaster px-5 py-4 flex items-center justify-between gap-4">
+              <div class="flex items-center gap-3.5 min-w-0">
+                <span class="w-12 h-12 rounded-xl bg-surface border border-hairline p-1 flex items-center justify-center shrink-0">
+                  <img src="deewania-car-rental.jpeg" alt="Deewania Car Rental | الديوانية لتأجير السيارات" class="w-full h-full official-logo" onerror="this.onerror=null;this.src='https://placehold.co/88x88/FFFFFF/0B356E?text=DCR';" />
+                </span>
+                <div class="leading-tight min-w-0 space-y-1">
+                  <span class="en-text text-sm sm:text-base font-extrabold text-ink block truncate">Deewania Car Rental</span>
+                  <span class="ar-text text-sm sm:text-base font-bold text-royal block truncate">الديوانية لتأجير السيارات</span>
+                </div>
+              </div>
+              <span class="text-xs sm:text-sm font-semibold shrink-0 whitespace-nowrap"><span class="ar-text text-royal">البحرين</span><span class="text-muted mx-1">|</span><span class="en-text text-ink">Bahrain</span></span>
+            </div>
+
+            <div class="pt-1">
+              <div class="rounded-2xl bg-alabaster border border-hairline px-5 py-3.5 flex flex-wrap items-center justify-between gap-4">
+                <div class="flex items-center gap-3.5">
+                  <span class="inline-flex items-center justify-center rounded-xl bg-royal/10 px-3 py-1.5 text-lg font-extrabold tracking-tight text-royal">1989</span>
+                  <div class="space-y-0.5">
+                    <p class="en-text text-sm font-bold text-ink">Experience Since 1989 | Deewania Estate Agency &amp; Building Construction | مركز الديوانية العقاري والإنشاءات</p>
+                    <p class="en-text text-xs font-medium text-muted">Established in Bahrain</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-1">
+              <a href="#properties" class="px-4 py-3.5 rounded-xl bg-royal hover:bg-royal-hover text-white text-center transition-colors flex flex-col items-center justify-center leading-tight gap-0.5">
+                <svg aria-hidden="true" class="w-5 h-5 mb-1.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6M9 9h.01M15 9h.01"/></svg>
+                <span class="en-text text-white text-xs font-bold">Browse Properties</span>
+                <span class="ar-text text-white/95 text-xs font-medium">تصفح العقارات</span>
+              </a>
+
+              <a id="hero-open-pdf" href="deewania-catalog.pdf" download="Deewania-Property-Catalog.pdf" class="px-4 py-3.5 rounded-xl border border-royal bg-surface hover:bg-alabaster text-ink text-center transition-colors flex flex-col items-center justify-center leading-tight gap-0.5">
+                <svg aria-hidden="true" class="w-5 h-5 mb-1.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M12 12v6m-3-3 3 3 3-3"/></svg>
+                <span class="en-text text-xs font-bold">Property Catalog PDF</span>
+                <span class="ar-text text-xs font-medium text-royal">كتالوج العقارات PDF</span>
+              </a>
+
+              <button type="button" id="hero-open-video" class="px-4 py-3.5 rounded-xl border border-bronze bg-bronze-soft hover:bg-alabaster text-ink text-center transition-colors flex flex-col items-center justify-center leading-tight gap-0.5">
+                <svg aria-hidden="true" class="w-6 h-6 mb-1" viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/></svg>
+                <span class="en-text text-xs font-bold">YouTube</span>
+                <span class="ar-text text-xs font-semibold text-royal">عرض اليوتيوب</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5">
+            <div class="rounded-2xl border border-hairline bg-alabaster p-5 sm:p-6">
+              <div class="rounded-xl bg-surface border border-hairline grid grid-cols-1 sm:grid-cols-2 divide-y sm:divide-y-0 sm:divide-x divide-hairline">
+                <div class="p-4 sm:p-5 flex flex-col items-center justify-between gap-3">
+                  <div class="w-full h-36 sm:h-40 flex items-center justify-center">
+                    <img src="Deewania estate Agency 1.jpg" alt="Deewania Estate Agency &amp; Building Construction | مركز الديوانية العقاري والإنشاءات" class="max-h-full max-w-full w-auto h-auto official-logo" onerror="this.onerror=null;this.src='https://placehold.co/320x280/FFFFFF/0B356E?text=DEA';" />
+                  </div>
+                  <div class="w-full pt-2.5 border-t border-hairline text-center space-y-0.5">
+                    <p class="en-text text-xs font-bold text-ink leading-snug">Deewania Estate Agency &amp; Building Construction</p>
+                    <p class="ar-text text-xs font-bold text-royal leading-snug">مركز الديوانية العقاري والإنشاءات</p>
+                  </div>
+                </div>
+                <div class="p-4 sm:p-5 flex flex-col items-center justify-between gap-3">
+                  <div class="w-full h-36 sm:h-40 flex items-center justify-center">
+                    <img src="deewania-car-rental.jpeg" alt="Deewania Car Rental | الديوانية لتأجير السيارات" class="max-h-full max-w-full w-auto h-auto official-logo" onerror="this.onerror=null;this.src='https://placehold.co/320x280/FFFFFF/0B356E?text=DCR';" />
+                  </div>
+                  <div class="w-full pt-2.5 border-t border-hairline text-center space-y-0.5">
+                    <p class="en-text text-xs font-bold text-ink leading-snug">Deewania Car Rental</p>
+                    <p class="ar-text text-xs font-bold text-royal leading-snug">الديوانية لتأجير السيارات</p>
+                  </div>
+                </div>
+              </div>
+              <div class="mt-4 pt-3 border-t border-hairline flex items-center justify-between gap-3 text-xs">
+                <span class="en-text font-bold text-ink">Kingdom of Bahrain</span>
+                <span class="ar-text font-bold text-royal">مملكة البحرين</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="metrics" aria-label="Agency Metrics | مؤشرات الوكالة" class="bg-alabaster border-b border-hairline">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 divide-y sm:divide-y-0 sm:divide-x divide-hairline">
+          <div class="py-7 sm:px-6 first:sm:ps-0 last:sm:pe-0 space-y-1">
+            <p id="metric-total" class="en-display text-4xl font-bold text-ink tracking-tight">15</p>
+            <p class="en-text text-xs font-bold text-ink">Total Active Properties</p>
+            <p class="ar-text text-xs font-semibold text-royal text-right">إجمالي العقارات المتاحة</p>
+          </div>
+          <div class="py-7 sm:px-6 first:sm:ps-0 last:sm:pe-0 space-y-1">
+            <p id="metric-rent" class="en-display text-4xl font-bold text-royal tracking-tight">5</p>
+            <p class="en-text text-xs font-bold text-ink">Properties for Rent</p>
+            <p class="ar-text text-xs font-semibold text-royal text-right">عقارات للإيجار</p>
+          </div>
+          <div class="py-7 sm:px-6 first:sm:ps-0 last:sm:pe-0 space-y-1">
+            <p id="metric-sale" class="en-display text-4xl font-bold text-ink tracking-tight">10</p>
+            <p class="en-text text-xs font-bold text-ink">Properties for Sale</p>
+            <p class="ar-text text-xs font-semibold text-royal text-right">عقارات للبيع</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="properties" class="py-16 sm:py-20 bg-surface border-b border-hairline">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-6 mb-8 border-b border-hairline">
+          <div class="space-y-1">
+            <span class="block w-10 h-0.5 bg-bronze mb-3"></span>
+            <h2 class="en-display text-3xl sm:text-4xl font-bold text-ink">Available Properties</h2>
+            <p class="ar-text text-xl sm:text-2xl font-bold text-royal">العقارات المتاحة</p>
+          </div>
+          <div id="live-count-badge" aria-live="polite" class="self-start md:self-auto px-4 py-2.5 rounded-xl bg-alabaster border border-hairline text-xs font-bold text-ink flex items-center gap-2"></div>
+        </div>
+
+        <div class="space-y-4 mb-8">
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3" role="group" aria-label="Transaction Filter | تصفية نوع المعاملة">
+            <button type="button" data-tx="all" aria-pressed="true" class="tx-filter-btn px-5 py-3.5 rounded-xl border transition-all flex items-center justify-between gap-2 text-xs sm:text-sm font-bold"><span class="en-text">All</span><span class="opacity-40">|</span><span class="ar-text">الكل</span></button>
+            <button type="button" data-tx="rent" aria-pressed="false" class="tx-filter-btn px-5 py-3.5 rounded-xl border transition-all flex items-center justify-between gap-2 text-xs sm:text-sm font-bold"><span class="en-text">For Rent</span><span class="opacity-40">|</span><span class="ar-text">للإيجار</span></button>
+            <button type="button" data-tx="sale" aria-pressed="false" class="tx-filter-btn px-5 py-3.5 rounded-xl border transition-all flex items-center justify-between gap-2 text-xs sm:text-sm font-bold"><span class="en-text">For Sale</span><span class="opacity-40">|</span><span class="ar-text">للبيع</span></button>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2" role="group" aria-label="Property Type Filter | تصفية نوع العقار">
+            <button type="button" data-type="all" aria-pressed="true" class="type-filter-btn px-3.5 py-2 rounded-xl border text-xs font-semibold transition-colors flex items-center gap-1.5"><span class="en-text">All Types</span><span class="opacity-40">|</span><span class="ar-text">جميع الأنواع</span></button>
+            <button type="button" data-type="apartments" aria-pressed="false" class="type-filter-btn px-3.5 py-2 rounded-xl border text-xs font-semibold transition-colors flex items-center gap-1.5"><span class="en-text">Apartments</span><span class="opacity-40">|</span><span class="ar-text">شقق</span></button>
+            <button type="button" data-type="villas" aria-pressed="false" class="type-filter-btn px-3.5 py-2 rounded-xl border text-xs font-semibold transition-colors flex items-center gap-1.5"><span class="en-text">Villas &amp; Houses</span><span class="opacity-40">|</span><span class="ar-text">فلل ومنازل</span></button>
+            <button type="button" data-type="buildings" aria-pressed="false" class="type-filter-btn px-3.5 py-2 rounded-xl border text-xs font-semibold transition-colors flex items-center gap-1.5"><span class="en-text">Whole Buildings</span><span class="opacity-40">|</span><span class="ar-text">مباني كاملة</span></button>
+            <button type="button" data-type="land" aria-pressed="false" class="type-filter-btn px-3.5 py-2 rounded-xl border text-xs font-semibold transition-colors flex items-center gap-1.5"><span class="en-text">Land</span><span class="opacity-40">|</span><span class="ar-text">أراضي</span></button>
+            <button type="button" data-type="commercial" aria-pressed="false" class="type-filter-btn px-3.5 py-2 rounded-xl border text-xs font-semibold transition-colors flex items-center gap-1.5"><span class="en-text">Commercial</span><span class="opacity-40">|</span><span class="ar-text">تجاري</span></button>
+          </div>
+        </div>
+
+        <div id="listings-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+        <div id="listings-empty" class="hidden rounded-2xl border border-hairline bg-alabaster p-10 text-center space-y-4">
+          <p class="en-text text-sm font-bold text-ink">No featured cards match this exact filter combination.</p>
+          <p class="ar-text text-sm font-bold text-royal">لا توجد بطاقات معروضة مطابقة لهذا الاختيار المحدد حالياً.</p>
+          <button type="button" id="reset-filters-btn" class="px-5 py-2.5 rounded-xl bg-royal hover:bg-royal-hover text-white text-xs font-bold transition-colors">Show All Listings | عرض جميع العقارات</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="py-16 sm:py-20 bg-alabaster border-b border-hairline">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 pb-6 mb-10 border-b border-hairline">
+          <div><span class="block w-10 h-0.5 bg-bronze mb-3"></span><h2 class="en-display text-3xl sm:text-4xl font-bold text-ink">Core Services</h2></div>
+          <h2 class="ar-text text-2xl sm:text-3xl font-bold text-royal text-right">الخدمات الأساسية</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <article class="rounded-2xl border border-hairline bg-surface p-6 sm:p-7 space-y-4">
+            <div class="flex items-start justify-between gap-4 border-b border-hairline pb-3.5"><h3 class="en-text text-base font-bold text-ink">01. Property Management</h3><h3 class="ar-text text-base font-bold text-royal text-right">إدارة الأملاك</h3></div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs sm:text-sm text-muted leading-relaxed">
+              <p class="en-text">Full rent ledger oversight, EWA utility coordination, preventive maintenance, and owner reporting.</p>
+              <p class="ar-text text-right">متابعة سجلات الإيجارات وتنسيق حسابات الكهرباء والماء (EWA) والصيانة الوقائية وتقارير الملاك.</p>
+            </div>
+          </article>
+          <article class="rounded-2xl border border-hairline bg-surface p-6 sm:p-7 space-y-4">
+            <div class="flex items-start justify-between gap-4 border-b border-hairline pb-3.5"><h3 class="en-text text-base font-bold text-ink">02. Leasing &amp; Rentals</h3><h3 class="ar-text text-base font-bold text-royal text-right">التأجير وعقود الإيجار</h3></div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs sm:text-sm text-muted leading-relaxed">
+              <p class="en-text">Tenant placement, bilingual lease drafting, renewals, and handover inspections across Bahrain.</p>
+              <p class="ar-text text-right">استقطاب المستأجرين وصياغة عقود الإيجار ثنائية اللغة والتجديدات ومحاضر التسليم في البحرين.</p>
+            </div>
+          </article>
+          <article class="rounded-2xl border border-hairline bg-surface p-6 sm:p-7 space-y-4">
+            <div class="flex items-start justify-between gap-4 border-b border-hairline pb-3.5"><h3 class="en-text text-base font-bold text-ink">03. Property Sales &amp; Brokerage</h3><h3 class="ar-text text-base font-bold text-royal text-right">بيع العقارات والوساطة</h3></div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs sm:text-sm text-muted leading-relaxed">
+              <p class="en-text">Direct and exclusive brokerage for apartments, family villas, and income-producing residences.</p>
+              <p class="ar-text text-right">وساطة مباشرة وحصرية لبيع الشقق والفلل العائلية والعقارات السكنية المدرّة للدخل.</p>
+            </div>
+          </article>
+          <article class="rounded-2xl border border-hairline bg-surface p-6 sm:p-7 space-y-4">
+            <div class="flex items-start justify-between gap-4 border-b border-hairline pb-3.5"><h3 class="en-text text-base font-bold text-ink">04. Land &amp; Building Investments</h3><h3 class="ar-text text-base font-bold text-royal text-right">استثمارات الأراضي والمباني</h3></div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs sm:text-sm text-muted leading-relaxed">
+              <p class="en-text">Advisory for whole buildings and plots across Manama, Muharraq, Diyar Al Muharraq, and A'Ali.</p>
+              <p class="ar-text text-right">استشارات شراء المباني الكاملة والأراضي في المنامة والمحرق وديار المحرق وعالي.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="mt-6">
+          <article class="rounded-2xl border border-hairline bg-surface p-6 sm:p-7 space-y-4">
+            <div class="flex items-center justify-between gap-4 border-b border-hairline pb-3.5">
+              <div class="flex items-center gap-3 min-w-0">
+                <img src="deewania-car-rental.jpeg" alt="Deewania Car Rental | الديوانية لتأجير السيارات" class="w-10 h-10 official-logo shrink-0" onerror="this.onerror=null;this.src='https://placehold.co/80x80/FFFFFF/0B356E?text=DCR';" />
+                <h3 class="en-text text-base font-bold text-ink">05. Deewania Car Rental</h3>
+              </div>
+              <h3 class="ar-text text-base font-bold text-royal text-right">الديوانية لتأجير السيارات</h3>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs sm:text-sm text-muted leading-relaxed">
+              <p class="en-text">Daily, weekly, and monthly car rental across Bahrain with dependable vehicles, flexible terms, and fast support.</p>
+              <p class="ar-text text-right">تأجير سيارات يومي وأسبوعي وشهري في البحرين بمركبات موثوقة وشروط مرنة واستجابة سريعة.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="media" class="py-16 sm:py-20 bg-surface border-b border-hairline">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 pb-6 mb-10 border-b border-hairline">
+          <div><span class="block w-10 h-0.5 bg-bronze mb-3"></span><h2 class="en-display text-3xl sm:text-4xl font-bold text-ink">Portfolio &amp; Video</h2></div>
+          <h2 class="ar-text text-2xl sm:text-3xl font-bold text-royal text-right">الملف التعريفي والفيديو</h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+          <div class="rounded-2xl border border-hairline bg-alabaster p-6 sm:p-8 flex flex-col justify-between gap-6">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between gap-2 text-xs font-bold text-bronze"><span class="en-text text-bronze">Corporate Dossier • PDF</span><span class="ar-text text-bronze">الملف التعريفي المؤسسي</span></div>
+              <h3 class="en-text text-xl font-bold text-ink">View Portfolio PDF</h3>
+              <p class="ar-text text-lg font-bold text-royal text-right">عرض الملف التعريفي PDF</p>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-muted leading-relaxed pt-2 border-t border-hairline">
+                <p class="en-text">Review Deewania Estate Agency services and Bahrain real estate track record since 1989.</p>
+                <p class="ar-text text-right">اطلع على خدمات مركز الديوانية العقاري وسجله العقاري في البحرين منذ عام 1989.</p>
+              </div>
+            </div>
+            <div>
+              <a id="card-open-pdf" href="deewania-catalog.pdf" download="Deewania-Property-Catalog.pdf" class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-royal hover:bg-royal-hover text-white transition-colors inline-flex flex-col items-center leading-tight gap-0.5">
+                <span class="en-text text-white text-xs font-bold">Download Portfolio PDF</span>
+                <span class="ar-text text-white/95 text-xs font-medium">تحميل الملف التعريفي</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="rounded-2xl border border-hairline bg-alabaster p-6 sm:p-8 flex flex-col justify-between gap-6">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between gap-2 text-xs font-bold text-bronze"><span class="en-text text-bronze">Video Tours • YouTube</span><span class="ar-text text-bronze">جولات مرئية • يوتيوب</span></div>
+              <h3 class="en-text text-xl font-bold text-ink">Watch on YouTube</h3>
+              <p class="ar-text text-lg font-bold text-royal text-right">شاهد مباشرة على يوتيوب</p>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-muted leading-relaxed pt-2 border-t border-hairline">
+                <p class="en-text">Explore featured walkthroughs of apartments, villas, buildings, and land across Bahrain.</p>
+                <p class="ar-text text-right">شاهد جولات مرئية للشقق والفلل والمباني الكاملة والأراضي في البحرين.</p>
+              </div>
+            </div>
+            <div>
+              <button type="button" id="card-open-video" class="w-full sm:w-auto px-6 py-3.5 rounded-xl border border-royal bg-surface hover:bg-royal hover:text-white text-ink transition-colors flex flex-col items-center leading-tight gap-0.5">
+                <span class="en-text text-xs font-bold">Open YouTube Preview</span>
+                <span class="ar-text text-xs font-medium">معاينة فيديو يوتيوب</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="py-16 sm:py-20 bg-alabaster">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 pb-6 mb-10 border-b border-hairline">
+          <div><span class="block w-10 h-0.5 bg-bronze mb-3"></span><h2 class="en-display text-3xl sm:text-4xl font-bold text-ink">Property Inquiry</h2></div>
+          <h2 class="ar-text text-2xl sm:text-3xl font-bold text-royal text-right">استفسار عقاري</h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+          <div class="lg:col-span-5 rounded-2xl border border-hairline bg-surface p-6 sm:p-7 space-y-5">
+            <div class="space-y-4 pb-4 border-b border-hairline">
+              <div class="flex items-center gap-3.5">
+                <img src="Deewania estate Agency 1.jpg" alt="Deewania Estate Agency &amp; Building Construction" class="w-14 h-14 official-logo shrink-0" onerror="this.onerror=null;this.src='https://placehold.co/96x96/FFFFFF/0B356E?text=DEA';" />
+                <div class="leading-tight">
+                  <p class="en-text text-sm font-extrabold text-ink">Deewania Estate Agency &amp; Building Construction</p>
+                  <p class="ar-text text-sm font-bold text-royal text-right">مركز الديوانية العقاري والإنشاءات</p>
+                  <p class="text-xs text-muted mt-0.5">Kingdom of Bahrain | مملكة البحرين</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-3.5 pt-3 border-t border-hairline">
+                <img src="deewania-car-rental.jpeg" alt="Deewania Car Rental" class="w-12 h-12 official-logo shrink-0" onerror="this.onerror=null;this.src='https://placehold.co/96x96/FFFFFF/0B356E?text=DCR';" />
+                <div class="leading-tight">
+                  <p class="en-text text-sm font-extrabold text-ink">Deewania Car Rental</p>
+                  <p class="ar-text text-sm font-bold text-royal text-right">الديوانية لتأجير السيارات</p>
+                  <p class="text-xs text-muted mt-0.5">Kingdom of Bahrain | مملكة البحرين</p>
+                </div>
+              </div>
+            </div>
+            <dl class="divide-y divide-hairline text-xs">
+              <div class="py-3 flex items-center justify-between gap-3"><dt class="en-text font-semibold text-muted">Experience | الخبرة</dt><dd class="font-bold text-ink">Since 1989 | منذ عام 1989</dd></div>
+              <div class="py-3 flex items-center justify-between gap-3"><dt class="en-text font-semibold text-muted">Response Time | سرعة الرد</dt><dd class="font-bold text-ink">~15 mins | خلال 15 دقيقة</dd></div>
+              <div class="py-3 flex items-center justify-between gap-3"><dt class="en-text font-semibold text-muted">Languages | اللغات</dt><dd class="font-bold text-ink text-right">English, Arabic, Hindi | الإنجليزية، العربية، الهندية</dd></div>
+              <div class="py-3 flex items-center justify-between gap-3"><dt class="en-text font-semibold text-muted">Portfolio | المحفظة</dt><dd id="contact-portfolio-summary" class="font-bold text-ink">15 (5 Rent • 10 Sale)</dd></div>
+            </dl>
+          </div>
+
+          <div class="lg:col-span-7 rounded-2xl border border-hairline bg-surface p-6 sm:p-8">
+            <form id="inquiry-form" class="space-y-5" novalidate>
+              <input type="hidden" name="access_key" value="b7f47806-b1ec-4588-bacb-52d8e75b2c28" />
+              <input type="hidden" name="subject" value="New Property Inquiry - Deewania Estate Agency" />
+              <input type="hidden" name="from_name" value="Deewania Website" />
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div class="space-y-1.5"><label for="inq-name" class="flex items-center justify-between text-xs font-bold text-ink"><span class="en-text">Full Name</span><span class="ar-text text-royal">الاسم الكامل</span></label><input id="inq-name" name="name" type="text" required class="w-full px-3.5 py-2.5 rounded-xl border border-hairline bg-alabaster text-sm text-ink focus:outline-none focus:border-royal" placeholder="Full Name | الاسم الكامل" /><p id="err-name" class="hidden text-xs text-red-700 font-medium"></p></div>
+                <div class="space-y-1.5"><label for="inq-phone" class="flex items-center justify-between text-xs font-bold text-ink"><span class="en-text">Phone Number</span><span class="ar-text text-royal">رقم الهاتف</span></label><input id="inq-phone" name="phone" type="tel" dir="ltr" required class="w-full px-3.5 py-2.5 rounded-xl border border-hairline bg-alabaster text-sm text-ink focus:outline-none focus:border-royal" placeholder="+973 3900 0000" /><p id="err-phone" class="hidden text-xs text-red-700 font-medium"></p></div>
+              </div>
+              <div class="space-y-1.5"><label for="inq-type" class="flex items-center justify-between text-xs font-bold text-ink"><span class="en-text">Inquiry Category (Rent / Sale / General)</span><span class="ar-text text-royal">نوع الاستفسار (إيجار / بيع / عام)</span></label><select id="inq-type" name="category" class="w-full px-3.5 py-2.5 rounded-xl border border-hairline bg-alabaster text-sm text-ink focus:outline-none focus:border-royal"><option value="rent">For Rent | للإيجار</option><option value="sale">For Sale | للبيع</option><option value="general">General / Property Management | عام / إدارة أملاك</option></select></div>
+              <div class="space-y-1.5"><label for="inq-message" class="flex items-center justify-between text-xs font-bold text-ink"><span class="en-text">Message &amp; Property Details</span><span class="ar-text text-royal">الرسالة وتفاصيل العقار</span></label><textarea id="inq-message" name="message" rows="4" required class="w-full px-3.5 py-2.5 rounded-xl border border-hairline bg-alabaster text-sm text-ink focus:outline-none focus:border-royal resize-y" placeholder="Property title or requirements | اسم العقار أو تفاصيل الطلب"></textarea><p id="err-message" class="hidden text-xs text-red-700 font-medium"></p></div>
+              <button type="submit" class="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-royal hover:bg-royal-hover text-white transition-colors flex flex-col items-center leading-tight gap-0.5"><span class="en-text text-white text-xs font-bold">Submit Inquiry</span><span class="ar-text text-white/95 text-xs font-medium">إرسال الاستفسار</span></button>
+            </form>
+            <div id="inquiry-confirmation" class="hidden rounded-xl border border-hairline bg-alabaster p-6 space-y-4">
+              <div class="border-s-4 border-bronze ps-4 space-y-1"><p class="en-text text-base font-bold text-ink">Inquiry Receipt Confirmed</p><p class="ar-text text-base font-bold text-royal text-right">تم تأكيد استلام استفسارك بنجاح</p></div>
+              <p id="confirmation-details" class="text-xs sm:text-sm text-muted leading-relaxed"></p>
+              <button type="button" id="confirmation-reset" class="px-5 py-2.5 rounded-xl border border-royal text-royal hover:bg-royal hover:text-white text-xs font-bold transition-colors">Send Another Inquiry | إرسال استفسار آخر</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-surface border-t border-hairline py-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-muted">
+      <div class="flex flex-wrap items-center gap-2.5">
+        <img src="Deewania estate Agency 1.jpg" alt="Deewania Estate Agency &amp; Building Construction" class="w-8 h-8 official-logo shrink-0" onerror="this.onerror=null;this.src='https://placehold.co/64x64/FFFFFF/0B356E?text=DEA';" />
+        <span class="en-text font-bold text-ink">Deewania Estate Agency &amp; Building Construction</span>
+        <span class="text-muted">|</span>
+        <span class="ar-text font-bold text-royal">مركز الديوانية العقاري والإنشاءات</span>
+        <span class="text-muted">•</span>
+        <span class="en-text font-bold text-ink">Deewania Car Rental</span>
+        <span class="text-muted">|</span>
+        <span class="ar-text font-bold text-royal">الديوانية لتأجير السيارات</span>
+      </div>
+      <div class="flex flex-wrap items-center justify-center sm:justify-end gap-3 text-center sm:text-end">
+        <p class="font-semibold text-ink">© 2026 Deewania Estate Agency &amp; Building Construction | مركز الديوانية العقاري والإنشاءات. All rights reserved. | جميع الحقوق محفوظة.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Property Detail Drawer -->
+  <div id="listing-drawer" class="fixed inset-0 z-50 hidden bg-ink/40 backdrop-blur-[1px] flex justify-end" role="dialog" aria-modal="true" aria-labelledby="drawer-title-en">
+    <div class="w-full max-w-xl bg-surface h-full border-s border-hairline p-6 sm:p-8 flex flex-col justify-between overflow-y-auto gap-6">
+      <div class="space-y-5">
+        <div class="flex items-start justify-between gap-4 border-b border-hairline pb-4">
+          <div class="space-y-1 min-w-0">
+            <p id="drawer-tx-tag" class="text-xs font-bold text-bronze"></p>
+            <h3 id="drawer-title-en" class="en-text text-xl font-bold text-ink"></h3>
+            <p id="drawer-title-ar" class="ar-text text-lg font-bold text-royal text-right"></p>
+          </div>
+          <button type="button" id="close-drawer" class="p-2 rounded-xl border border-hairline text-ink hover:bg-alabaster shrink-0" aria-label="Close | إغلاق">✕</button>
+        </div>
+
+        <div id="drawer-gallery" class="space-y-2.5"></div>
+        <div id="drawer-video-wrap" class="hidden space-y-2">
+          <p class="text-xs font-bold text-ink">Property Video | فيديو العقار</p>
+          <div id="drawer-video-box" class="rounded-xl overflow-hidden border border-hairline bg-ink"></div>
+        </div>
+
+        <div id="drawer-price-box" class="rounded-xl bg-alabaster border border-hairline p-4 flex items-center justify-between gap-3"></div>
+
+        <div class="rounded-xl border border-hairline bg-surface p-4 space-y-2">
+          <p class="text-xs font-bold text-royal">Description | الوصف الكامل</p>
+          <p id="drawer-desc-en" class="text-xs sm:text-sm text-ink whitespace-pre-line leading-relaxed"></p>
+          <p id="drawer-desc-ar" class="ar-text text-xs sm:text-sm text-right whitespace-pre-line leading-relaxed"></p>
+        </div>
+
+        <dl id="drawer-specs" class="divide-y divide-hairline text-xs sm:text-sm"></dl>
+
+        <div class="rounded-xl border border-bronze/50 bg-bronze-soft/60 p-4 space-y-2 text-xs">
+          <p class="font-extrabold text-ink">Deewania Estate Agency &amp; Building Construction | مركز الديوانية العقاري والإنشاءات</p>
+          <p id="drawer-staff-contact" class="font-bold text-royal"></p>
+          <div class="flex flex-wrap gap-2 pt-1">
+            <a id="drawer-call-link" href="tel:+97339459826" class="px-3.5 py-2 rounded-lg border border-royal bg-surface text-royal hover:bg-royal hover:text-white font-bold">📞 Call Sales Staff</a>
+            <a id="drawer-wa-link" href="#" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-lg bg-royal text-white hover:bg-royal-hover font-bold">💬 WhatsApp</a>
+            <a id="drawer-map-link" href="#" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-lg border border-hairline bg-surface text-ink hover:border-royal font-bold">📍 Google Maps</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-4 border-t border-hairline flex flex-col sm:flex-row gap-3">
+        <button type="button" id="drawer-inquire-btn" class="flex-1 px-4 py-3.5 rounded-xl bg-royal hover:bg-royal-hover text-white transition-colors flex flex-col items-center leading-tight gap-0.5"><span class="en-text text-white text-xs font-bold">Inquire About This Property</span><span class="ar-text text-white/95 text-xs font-medium">استفسر عن هذا العقار</span></button>
+        <button type="button" id="drawer-delete-btn" class="hidden px-4 py-3.5 rounded-xl border border-red-600 text-red-700 hover:bg-red-50 transition-colors flex flex-col items-center leading-tight gap-0.5"><span class="en-text text-red-700 text-xs font-bold">Delete Listing</span><span class="ar-text text-red-700 text-xs font-medium">حذف العقار</span></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Unified Deewania Login + Role-Separated Portal Modal -->
+  <div id="portal-modal" class="fixed inset-0 z-50 hidden bg-ink/45 backdrop-blur-[1px] p-4 flex items-center justify-center" role="dialog" aria-modal="true" aria-labelledby="portal-modal-title">
+    <div class="w-full max-w-4xl max-h-[92vh] bg-surface rounded-2xl border border-hairline overflow-hidden flex flex-col">
+      <div class="px-6 py-4 bg-alabaster border-b border-hairline flex items-center justify-between gap-3 shrink-0">
+        <div>
+          <h3 id="portal-modal-title" class="text-sm sm:text-base font-bold text-ink"><span class="en-text">Deewania Login Portal</span><span class="text-muted mx-1">|</span><span class="ar-text">بوابة دخول الديوانية</span></h3>
+          <p id="portal-user-badge" class="text-xs text-muted mt-0.5 hidden"></p>
+        </div>
+        <div class="flex items-center gap-2">
+          <button type="button" id="portal-logout-btn" class="hidden px-3 py-1.5 rounded-lg border border-red-600 text-red-700 hover:bg-red-50 text-xs font-bold">Logout | خروج</button>
+          <button type="button" id="close-portal-modal" class="p-2 rounded-xl border border-hairline bg-surface text-ink hover:bg-alabaster" aria-label="Close | إغلاق">✕</button>
+        </div>
+      </div>
+
+      <div id="portal-scroll-body" class="p-6 overflow-y-auto space-y-6 scroll-smooth">
+        <div id="portal-login-view" class="max-w-md mx-auto space-y-5">
+          <form id="portal-login-form" class="space-y-4">
+            <div class="space-y-1.5">
+              <label for="login-username" class="flex items-center justify-between text-xs font-bold text-ink">
+                <span class="en-text">Username / Phone Number</span>
+                <span class="ar-text text-royal">اسم المستخدم / رقم الهاتف</span>
+              </label>
+              <input id="login-username" type="text" required class="w-full px-3.5 py-2.5 rounded-xl border border-hairline bg-alabaster text-sm text-ink focus:outline-none focus:border-royal" placeholder="e.g. 36384445 or admin" />
+            </div>
+            <div class="space-y-1.5">
+              <label for="login-password" class="flex items-center justify-between text-xs font-bold text-ink">
+                <span class="en-text">Password</span>
+                <span class="ar-text text-royal">كلمة المرور</span>
+              </label>
+              <input id="login-password" type="password" required class="w-full px-3.5 py-2.5 rounded-xl border border-hairline bg-alabaster text-sm text-ink focus:outline-none focus:border-royal" placeholder="••••••••" />
+            </div>
+            <p id="login-error" class="hidden text-xs text-red-700 font-semibold"></p>
+            <button type="submit" class="w-full px-5 py-3 rounded-xl bg-royal hover:bg-royal-hover text-white text-xs font-bold transition-colors">Sign In | تسجيل الدخول</button>
+          </form>
+        </div>
+
+        <div id="portal-dashboard-view" class="hidden space-y-6">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-hairline pb-3" role="tablist">
+            <div id="portal-staff-info-box" class="px-4 py-2 rounded-xl border border-bronze/60 bg-bronze-soft text-xs font-extrabold text-ink flex items-center gap-2">
+              <span class="text-royal">Sales Staff:</span>
+              <span id="portal-staff-info-text">—</span>
+            </div>
+
+            <div class="flex flex-wrap gap-2">
+              <button type="button" id="tab-btn-manage" data-tab="manage" aria-selected="false" class="portal-tab-btn hidden px-4 py-2 rounded-xl border border-hairline text-xs font-bold transition-colors">All Listings &amp; Uploaders | إدارة العقارات</button>
+              <button type="button" id="tab-btn-staff" data-tab="staff" aria-selected="false" class="portal-tab-btn hidden px-4 py-2 rounded-xl border border-hairline text-xs font-bold transition-colors">Sales Staff Accounts | إدارة الموظفين</button>
+            </div>
+          </div>
+
+          <!-- STAFF UPLOAD TAB (Device Image & Video Upload + Optional Map) -->
+          <div id="portal-tab-upload" class="hidden space-y-5">
+            <form id="upload-property-form" class="space-y-4">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div class="space-y-1.5"><label for="up-tx" class="text-xs font-bold text-ink">Purpose | نوع العرض</label><select id="up-tx" class="w-full px-3.5 py-2.5 rounded-xl border border-hairline bg-alabaster text-sm text-ink"><option value="sale">For Sale | للبيع</option><option value="rent">For Rent | للإيجار</option></select></div>
+                <div class="space-y-1.5"><label for="up-type" class="text-xs font-bold text-ink">Property Type | نوع العقار</label><select id="up-type" class="w-full px-3.5 py-2.5 rounded-xl border border-hairline bg-alabaster text-sm text-ink"><option value="apartments">Flat / Apartment | شقة</option><option value="villas">Villa &amp; House | فيلا / منزل</option><option value="buildings">Whole Building | مبنى كامل</option><option value="land">Land | أرض</option><option value="commercial">Commercial | تجاري</option></select></div>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <input id="up-title-en" type="text" required class="px-3.5 py-2.5 rounded-xl border border-hairline bg-alabaster text-sm text-ink" placeholder="Title (English)" />
+                <input id="up-title-ar" type="text" dir="rtl" class="px-3.5 py-2.5 rounded-xl border border-hairline bg-alabaster text-sm text-ink" placeholder="العنوان (بالعربي)" />
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <input id="up-loc-en" type="text" required class="px-3.5 py-2.5 rounded-xl border border-hairline bg-alabaster text-sm text-ink" placeholder="Location (English)" />
+                <input id="up-loc-ar" type="text" dir="rtl" class="px-3.5 py-2.5 rounded-xl border border-hairline bg-alabaster text-sm text-ink" placeholder="الموقع (بالعربي)" />
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <input id="up-specs-en" type="text" required class="px-3.5 py-2.5 rounded-xl border border-hairline bg-alabaster text-sm text-ink" placeholder="Specs (English)" />
+                <input id="up-specs-ar" type="text" dir="rtl" class="px-3.5 py-2.5 rounded-xl border border-hairline bg-alabaster text-sm text-ink" placeholder="المواصفات (بالعربي)" />
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <input id="up-price-en" type="text" required class="px-3.5 py-2.5 rounded-xl border border-hairline bg-alabaster text-sm text-ink" placeholder="Price (e.g. 120,000 BHD)" />
+                <input id="up-price-ar" type="text" dir="rtl" class="px-3.5 py-2.5 rounded-xl border border-hairline bg-alabaster text-sm text-ink" placeholder="السعر (مثال: 120,000 د.ب)" />
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <label class="px-3.5 py-2.5 rounded-xl border border-hairline bg-alabaster text-xs font-semibold flex items-center justify-between cursor-pointer">
+                  <span>Images (Device) | صور</span>
+                  <input id="up-photo-files" type="file" accept="image/*" multiple class="hidden" />
+                  <span id="up-photo-count" class="text-royal font-bold">0 selected</span>
+                </label>
+                <label class="px-3.5 py-2.5 rounded-xl border border-hairline bg-alabaster text-xs font-semibold flex items-center justify-between cursor-pointer">
+                  <span>Video (Device) | فيديو</span>
+                  <input id="up-video-file" type="file" accept="video/*" class="hidden" />
+                  <span id="up-video-name" class="text-royal font-bold truncate max-w-[110px]">None</span>
+                </label>
+                <input id="up-map-url" type="url" class="px-3.5 py-2.5 rounded-xl border border-hairline bg-alabaster text-sm text-ink" placeholder="Google Maps Link (Optional) | خريطة" />
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <textarea id="up-desc-en" rows="3" class="px-3.5 py-2.5 rounded-xl border border-hairline bg-alabaster text-sm text-ink" placeholder="Full Description (English) | الوصف الكامل"></textarea>
+                <textarea id="up-desc-ar" rows="3" dir="rtl" class="px-3.5 py-2.5 rounded-xl border border-hairline bg-alabaster text-sm text-ink" placeholder="الوصف الكامل (بالعربي)"></textarea>
+              </div>
+              <p id="upload-status" class="hidden text-xs font-semibold text-royal"></p>
+              <button type="submit" id="publish-listing-btn" class="px-6 py-3 rounded-xl bg-royal hover:bg-royal-hover text-white text-xs font-bold transition-colors">Publish Listing | نشر العقار</button>
+            </form>
+          </div>
+
+          <!-- ADMIN MANAGE ALL LISTINGS TAB (NO UPLOAD FORM) -->
+          <div id="portal-tab-manage" class="hidden space-y-5">
+            <form id="admin-edit-listing-form" class="hidden rounded-2xl border border-bronze bg-bronze-soft/50 p-4 sm:p-5 space-y-3">
+              <div class="flex items-center justify-between">
+                <h4 class="text-xs font-extrabold text-ink">Edit Listing | تعديل العقار</h4>
+                <button type="button" id="cancel-edit-listing" class="text-xs font-bold text-muted hover:text-ink">Cancel | إلغاء</button>
+              </div>
+              <input id="edit-prop-id" type="hidden" />
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                <select id="edit-prop-tx" class="px-3 py-2 rounded-xl border border-hairline bg-surface text-xs text-ink"><option value="sale">For Sale</option><option value="rent">For Rent</option></select>
+                <select id="edit-prop-type" class="px-3 py-2 rounded-xl border border-hairline bg-surface text-xs text-ink">
+                  <option value="apartments">Apartments</option><option value="villas">Villas &amp; Houses</option><option value="buildings">Whole Buildings</option><option value="land">Land</option><option value="commercial">Commercial</option>
+                </select>
+                <input id="edit-prop-price-en" type="text" required class="px-3 py-2 rounded-xl border border-hairline bg-surface text-xs text-ink" placeholder="Price (EN)" />
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <input id="edit-prop-title-en" type="text" required class="px-3 py-2 rounded-xl border border-hairline bg-surface text-xs text-ink" placeholder="Title (EN)" />
+                <input id="edit-prop-title-ar" type="text" dir="rtl" class="px-3 py-2 rounded-xl border border-hairline bg-surface text-xs text-ink" placeholder="العنوان (AR)" />
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <input id="edit-prop-loc-en" type="text" required class="px-3 py-2 rounded-xl border border-hairline bg-surface text-xs text-ink" placeholder="Location (EN)" />
+                <input id="edit-prop-specs-en" type="text" required class="px-3 py-2 rounded-xl border border-hairline bg-surface text-xs text-ink" placeholder="Specs (EN)" />
+              </div>
+              <div class="grid grid-cols-1 gap-3">
+                <input id="edit-prop-map-url" type="url" class="px-3 py-2 rounded-xl border border-hairline bg-surface text-xs text-ink" placeholder="Google Maps URL (Optional)" />
+              </div>
+              <textarea id="edit-prop-desc-en" rows="2" class="w-full px-3 py-2 rounded-xl border border-hairline bg-surface text-xs text-ink" placeholder="Full Description (EN)"></textarea>
+              <button type="submit" class="px-5 py-2.5 rounded-xl bg-royal text-white text-xs font-bold">Save Changes | حفظ التعديلات</button>
+            </form>
+
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <p class="text-xs text-muted font-semibold">All property types shown with uploader name &amp; phone. Edit or delete any listing.</p>
+              <select id="admin-filter-type" class="px-3 py-2 rounded-xl border border-hairline bg-alabaster text-xs font-bold text-ink">
+                <option value="all">All Types | جميع الأنواع</option>
+                <option value="apartments">Apartments | شقق</option>
+                <option value="villas">Villas &amp; Houses | فلل ومنازل</option>
+                <option value="buildings">Whole Buildings | مباني كاملة</option>
+                <option value="land">Land | أراضي</option>
+                <option value="commercial">Commercial | تجاري</option>
+              </select>
+            </div>
+
+            <div id="admin-listings-list" class="divide-y divide-hairline rounded-xl border border-hairline bg-surface"></div>
+          </div>
+
+          <!-- ADMIN SALES STAFF MANAGER TAB -->
+          <div id="portal-tab-staff" class="hidden space-y-6">
+            <div class="rounded-xl border border-hairline bg-alabaster p-4 text-xs text-muted space-y-1">
+              <p class="font-bold text-ink">Sales Staff Login Credentials | بيانات دخول فريق المبيعات</p>
+              <p>Staff log in with their <strong class="text-ink">phone number</strong> as username and common password <strong class="text-ink">Deewania@2027</strong>. Adding or editing a staff member here immediately updates their login.</p>
+            </div>
+
+            <form id="staff-form" class="rounded-2xl border border-hairline bg-alabaster p-4 sm:p-5 space-y-3">
+              <div class="flex items-center justify-between">
+                <h4 id="staff-form-title" class="text-xs font-extrabold text-ink">Add New Sales Staff | إضافة موظف مبيعات جديد</h4>
+                <button type="button" id="cancel-edit-staff" class="hidden text-xs font-bold text-muted hover:text-ink">Cancel Edit | إلغاء التعديل</button>
+              </div>
+              <input id="staff-edit-doc-id" type="hidden" />
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <input id="staff-name-input" type="text" required class="px-3.5 py-2.5 rounded-xl border border-hairline bg-surface text-sm text-ink" placeholder="Staff Name (e.g. Dill)" />
+                <input id="staff-phone-input" type="tel" dir="ltr" required class="px-3.5 py-2.5 rounded-xl border border-hairline bg-surface text-sm text-ink" placeholder="Phone Number (8 digits, e.g. 36384445)" />
+              </div>
+              <p id="staff-status" class="hidden text-xs font-semibold text-green-700"></p>
+              <button type="submit" id="staff-submit-btn" class="px-5 py-2.5 rounded-xl bg-royal hover:bg-royal-hover text-white text-xs font-bold">Add Staff Account | إنشاء حساب الموظف</button>
+            </form>
+
+            <div id="staff-list" class="divide-y divide-hairline rounded-xl border border-hairline bg-surface"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- YouTube Modal -->
+  <div id="video-modal" class="fixed inset-0 z-50 hidden bg-ink/40 backdrop-blur-[1px] p-4 flex items-center justify-center" role="dialog" aria-modal="true" aria-labelledby="video-modal-title">
+    <div class="w-full max-w-2xl bg-surface rounded-2xl border border-hairline overflow-hidden">
+      <div class="px-6 py-4 bg-alabaster border-b border-hairline flex items-center justify-between gap-3">
+        <h3 id="video-modal-title" class="text-sm font-bold text-ink"><span class="en-text">YouTube Preview</span><span class="text-muted mx-1">|</span><span class="ar-text">معاينة فيديو يوتيوب</span></h3>
+        <button type="button" id="close-video-modal" class="p-2 rounded-xl border border-hairline bg-surface text-ink hover:bg-alabaster" aria-label="Close | إغلاق">✕</button>
+      </div>
+      <div class="p-6 space-y-5">
+        <div class="rounded-xl border border-hairline bg-alabaster p-8 text-center space-y-2">
+          <p class="en-text text-base font-bold text-ink">Deewania Estate Agency &amp; Building Construction</p>
+          <p class="ar-text text-base font-bold text-royal">مركز الديوانية العقاري والإنشاءات</p>
+          <p class="text-xs text-muted">Watch video walkthroughs directly on YouTube | شاهد الجولات المرئية مباشرة على يوتيوب</p>
+        </div>
+        <div class="flex flex-wrap items-center justify-end gap-3">
+          <button type="button" id="video-close-btn" class="px-4 py-2.5 rounded-xl border border-hairline text-xs font-semibold text-ink hover:bg-alabaster">Close | إغلاق</button>
+          <a href="https://www.youtube.com/watch?v=L1B3u3DlmE0" target="_blank" rel="noopener noreferrer" class="px-4 py-3.5 rounded-xl border border-bronze bg-bronze-soft hover:bg-alabaster text-ink text-center transition-colors flex flex-col items-center justify-center leading-tight gap-0.5"><span class="en-text text-xs font-bold">YouTube</span><span class="ar-text text-xs font-semibold text-royal">عرض اليوتيوب</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
+    import { getFirestore, collection, onSnapshot, addDoc, updateDoc, deleteDoc, doc, serverTimestamp, query, orderBy } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
+    import { getStorage, ref, uploadBytes, getDownloadURL } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-storage.js";
+
+    const FIREBASE_CONFIG = {
+      apiKey: "YOUR_API_KEY",
+      authDomain: "deewaniacenter-portfolio.firebaseapp.com",
+      projectId: "deewaniacenter-portfolio",
+      storageBucket: "deewaniacenter-portfolio.firebasestorage.app",
+      messagingSenderId: "YOUR_SENDER_ID",
+      appId: "YOUR_APP_ID",
+    };
+
+    const HAS_REAL_FIREBASE_CONFIG =
+      !FIREBASE_CONFIG.apiKey.startsWith("YOUR_") &&
+      !FIREBASE_CONFIG.messagingSenderId.startsWith("YOUR_") &&
+      !FIREBASE_CONFIG.appId.startsWith("YOUR_");
+
+    const app = initializeApp(FIREBASE_CONFIG);
+    const db = getFirestore(app);
+    const storage = getStorage(app);
+
+    const STORAGE_KEY_LISTINGS = "deewania_published_listings_v1";
+    const MAX_VIDEO_BYTES = 25 * 1024 * 1024;
+
+    const COMPANY_NAME_EN = "Deewania Estate Agency & Building Construction";
+    const COMPANY_NAME_AR = "مركز الديوانية العقاري والإنشاءات";
+    const ADMIN_CREDENTIALS = { username: "admin", password: "Deewania@admin", name: "Admin" };
+    const STAFF_COMMON_PASSWORD = "Deewania@2027";
+    const DEFAULT_STAFF = [
+      { id: "staff-1", name: "Dill", phone: "36384445" },
+      { id: "staff-2", name: "Adams", phone: "32255155" },
+      { id: "staff-3", name: "Joy", phone: "39456091" },
+      { id: "staff-4", name: "Abdulla", phone: "39459826" },
+    ];
+
+    const TYPE_LABELS = {
+      apartments: { en: "Apartments", ar: "شقق" },
+      villas: { en: "Villas & Houses", ar: "فلل ومنازل" },
+      buildings: { en: "Whole Buildings", ar: "مباني كاملة" },
+      land: { en: "Land", ar: "أراضي" },
+      commercial: { en: "Commercial", ar: "تجاري" },
+    };
+
+    const FALLBACK_PROPERTIES = [
+      { id: "sale-1", tx: "sale", type: "apartments", titleEn: "Al Juffair 2BR Apartment", titleAr: "شقة غرفتين في الجفير", locationEn: "Al Juffair, Capital Governorate", locationAr: "الجفير، محافظة العاصمة", specsEn: "2 Beds • 2 Baths • 114 sqm", specsAr: "غرفتان • حمامان • 114 م²", priceEn: "75,000 BHD", priceAr: "75,000 د.ب", statusEn: "For Sale", statusAr: "للبيع", uploadedBy: "Abdulla", uploadedByPhone: "39459826", mapUrl: "https://maps.google.com/?q=Al+Juffair+Bahrain", videoUrl: "", images: ["https://placehold.co/800x480/E2E8F0/0B356E?text=Al+Juffair+2BR+Apartment"], descriptionEn: "Modern 2-bedroom apartment in Al Juffair with managed building services.", descriptionAr: "شقة حديثة من غرفتين في الجفير مع خدمات إدارة متكاملة." },
+      { id: "sale-2", tx: "sale", type: "buildings", titleEn: "Gudaibiya Whole Building", titleAr: "مبنى كامل في القضيبية", locationEn: "Gudaibiya, Manama", locationAr: "القضيبية، المنامة", specsEn: "Whole Building • 129 sqm", specsAr: "مبنى كامل • 129 م²", priceEn: "155,000 BHD", priceAr: "155,000 د.ب", statusEn: "For Sale", statusAr: "للبيع", uploadedBy: "Abdulla", uploadedByPhone: "39459826", mapUrl: "", videoUrl: "", images: [], descriptionEn: "Whole building in Gudaibiya suitable for residential or mixed investment.", descriptionAr: "مبنى كامل في القضيبية مناسب للاستثمار السكني أو المختلط." },
+      { id: "sale-3", tx: "sale", type: "buildings", titleEn: "Mahooz Whole Building", titleAr: "مبنى كامل في الماحوز", locationEn: "Mahooz, Manama", locationAr: "الماحوز، المنامة", specsEn: "Whole Building • 333 sqm", specsAr: "مبنى كامل • 333 م²", priceEn: "395,000 BHD", priceAr: "395,000 د.ب", statusEn: "For Sale", statusAr: "للبيع", uploadedBy: "Abdulla", uploadedByPhone: "39459826", mapUrl: "", videoUrl: "", images: [], descriptionEn: "Whole building in Mahooz with strong rental demand.", descriptionAr: "مبنى كامل في الماحوز بطلب إيجاري قوي." },
+      { id: "sale-4", tx: "sale", type: "land", titleEn: "Diyar Al Muharraq Riya District Land", titleAr: "أرض في ديار المحرق - حي ريا", locationEn: "Riya District, Diyar Al Muharraq", locationAr: "حي ريا، ديار المحرق", specsEn: "Residential Plot • 221 sqm", specsAr: "أرض سكنية • 221 م²", priceEn: "78,000 BHD", priceAr: "78,000 د.ب", statusEn: "For Sale", statusAr: "للبيع", uploadedBy: "Joy", uploadedByPhone: "39456091", mapUrl: "", videoUrl: "", images: [], descriptionEn: "Residential plot in Riya District, Diyar Al Muharraq.", descriptionAr: "أرض سكنية في حي ريا بديار المحرق." },
+      { id: "sale-5", tx: "sale", type: "land", titleEn: "Ras Hayan Land", titleAr: "أرض في رأس حيان", locationEn: "Ras Hayan, Southern Governorate", locationAr: "رأس حيان، المحافظة الجنوبية", specsEn: "Land Plot • 484 sqm", specsAr: "أرض • 484 م²", priceEn: "99,128 BHD", priceAr: "99,128 د.ب", statusEn: "For Sale", statusAr: "للبيع", uploadedBy: "Joy", uploadedByPhone: "39456091", mapUrl: "", videoUrl: "", images: [], descriptionEn: "Land plot in Ras Hayan.", descriptionAr: "أرض في رأس حيان." },
+      { id: "sale-6", tx: "sale", type: "land", titleEn: "Hoorat A'Ali Land", titleAr: "أرض في هورة عالي", locationEn: "Hoorat A'Ali, Central Governorate", locationAr: "هورة عالي، المحافظة الوسطى", specsEn: "Land Plot • 780 sqm", specsAr: "أرض • 780 م²", priceEn: "170,000 BHD", priceAr: "170,000 د.ب", statusEn: "For Sale", statusAr: "للبيع", uploadedBy: "Dill", uploadedByPhone: "36384445", mapUrl: "", videoUrl: "", images: [], descriptionEn: "Land plot in Hoorat A'Ali.", descriptionAr: "أرض في هورة عالي." },
+      { id: "sale-7", tx: "sale", type: "land", titleEn: "Arad Corner Land", titleAr: "أرض زاوية في عراد", locationEn: "Arad, Muharraq Governorate", locationAr: "عراد، محافظة المحرق", specsEn: "Corner Plot • 495 sqm", specsAr: "أرض زاوية • 495 م²", priceEn: "144,000 BHD", priceAr: "144,000 د.ب", statusEn: "For Sale", statusAr: "للبيع", uploadedBy: "Adams", uploadedByPhone: "32255155", mapUrl: "", videoUrl: "", images: [], descriptionEn: "Corner plot in Arad.", descriptionAr: "أرض زاوية في عراد." },
+      { id: "sale-8", tx: "sale", type: "land", titleEn: "A'Ali Al-Ramli Land", titleAr: "أرض في عالي الرملي", locationEn: "Al-Ramli, A'Ali", locationAr: "الرملي، عالي", specsEn: "Land Plot • 199 sqm", specsAr: "أرض • 199 م²", priceEn: "68,500 BHD", priceAr: "68,500 د.ب", statusEn: "For Sale", statusAr: "للبيع", uploadedBy: "Adams", uploadedByPhone: "32255155", mapUrl: "", videoUrl: "", images: [], descriptionEn: "Land plot in Al-Ramli, A'Ali.", descriptionAr: "أرض في الرملي عالي." },
+      { id: "sale-9", tx: "sale", type: "apartments", titleEn: "Al Juffair 2BR Apartment", titleAr: "شقة غرفتين في الجفير", locationEn: "Al Juffair, Capital Governorate", locationAr: "الجفير، محافظة العاصمة", specsEn: "2 Beds • 2 Baths • 133 sqm", specsAr: "غرفتان • حمامان • 133 م²", priceEn: "50,000 BHD", priceAr: "50,000 د.ب", statusEn: "For Sale", statusAr: "للبيع", uploadedBy: "Joy", uploadedByPhone: "39456091", mapUrl: "", videoUrl: "", images: [], descriptionEn: "2-bedroom apartment in Al Juffair.", descriptionAr: "شقة غرفتين في الجفير." },
+      { id: "sale-10", tx: "sale", type: "land", titleEn: "Diyar Al Muharraq Mazoon Land", titleAr: "أرض في ديار المحرق - مزون", locationEn: "Mazoon, Diyar Al Muharraq", locationAr: "مزون، ديار المحرق", specsEn: "Land Plot • 723 sqm", specsAr: "أرض • 723 م²", priceEn: "260,000 BHD", priceAr: "260,000 د.ب", statusEn: "For Sale", statusAr: "للبيع", uploadedBy: "Abdulla", uploadedByPhone: "39459826", mapUrl: "", videoUrl: "", images: [], descriptionEn: "Land plot in Mazoon, Diyar Al Muharraq.", descriptionAr: "أرض في مزون بديار المحرق." },
+      { id: "rent-1", tx: "rent", type: "apartments", titleEn: "Regent Tower Flat for Rent", titleAr: "شقة للإيجار في برج ريجنت", locationEn: "Regent Tower • Managed Portfolio", locationAr: "برج ريجنت • محفظة مُدارة", specsEn: "Managed Residential Flat Category", specsAr: "فئة شقق سكنية مُدارة للإيجار", priceEn: "Contact for Rent", priceAr: "تواصل لمعرفة الإيجار", statusEn: "For Rent • Managed", statusAr: "للإيجار • مُدار", uploadedBy: "Joy", uploadedByPhone: "39456091", mapUrl: "", videoUrl: "", images: [], descriptionEn: "Managed residential flat in Regent Tower.", descriptionAr: "شقة سكنية مُدارة في برج ريجنت." },
+      { id: "rent-2", tx: "rent", type: "villas", titleEn: "Malkiya Residential Villa for Rent", titleAr: "فيلا سكنية للإيجار في المالكية", locationEn: "Malkiya • Managed Portfolio", locationAr: "المالكية • محفظة مُدارة", specsEn: "Representative Residential Villa Category", specsAr: "فئة فلل سكنية مُدارة للإيجار", priceEn: "Contact for Rent", priceAr: "تواصل لمعرفة الإيجار", statusEn: "For Rent • Managed", statusAr: "للإيجار • مُدار", uploadedBy: "Dill", uploadedByPhone: "36384445", mapUrl: "", videoUrl: "", images: [], descriptionEn: "Residential villa in Malkiya.", descriptionAr: "فيلا سكنية في المالكية." },
+      { id: "rent-3", tx: "rent", type: "villas", titleEn: "AlHamlah Family Villa for Rent", titleAr: "فيلا عائلية للإيجار في الهملة", locationEn: "AlHamlah • Managed Portfolio", locationAr: "الهملة • محفظة مُدارة", specsEn: "Representative Family Villa Category", specsAr: "فئة فلل عائلية مُدارة للإيجار", priceEn: "Contact for Rent", priceAr: "تواصل لمعرفة الإيجار", statusEn: "For Rent • Managed", statusAr: "للإيجار • مُدار", uploadedBy: "Dill", uploadedByPhone: "36384445", mapUrl: "", videoUrl: "", images: [], descriptionEn: "Family villa in AlHamlah.", descriptionAr: "فيلا عائلية في الهملة." },
+      { id: "rent-4", tx: "rent", type: "apartments", titleEn: "Al Juffair Furnished Apartment for Rent", titleAr: "شقة مفروشة للإيجار في الجفير", locationEn: "Al Juffair • Representative Rental", locationAr: "الجفير • فئة تأجير تمثيلية", specsEn: "Furnished Apartment Rental Category", specsAr: "فئة شقق مفروشة للإيجار", priceEn: "Contact for Rent", priceAr: "تواصل لمعرفة الإيجار", statusEn: "For Rent • Managed", statusAr: "للإيجار • مُدار", uploadedBy: "Joy", uploadedByPhone: "39456091", mapUrl: "", videoUrl: "", images: [], descriptionEn: "Furnished apartment for rent in Al Juffair.", descriptionAr: "شقة مفروشة للإيجار في الجفير." },
+      { id: "rent-5", tx: "rent", type: "commercial", titleEn: "Manama Commercial Office / Shop for Rent", titleAr: "مكتب / محل تجاري للإيجار في المنامة", locationEn: "Manama • Representative Rental", locationAr: "المنامة • فئة تأجير تمثيلية", specsEn: "Commercial Office & Retail Category", specsAr: "فئة مكاتب ومحلات تجارية للإيجار", priceEn: "Contact for Rent", priceAr: "تواصل لمعرفة الإيجار", statusEn: "For Rent • Managed", statusAr: "للإيجار • مُدار", uploadedBy: "Abdulla", uploadedByPhone: "39459826", mapUrl: "", videoUrl: "", images: [], descriptionEn: "Commercial office or shop for rent in Manama.", descriptionAr: "مكتب أو محل تجاري للإيجار في المنامة." },
+    ];
+
+    function loadLocalListings() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY_LISTINGS);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (Array.isArray(parsed) && parsed.length) return parsed;
+        }
+      } catch (e) {}
+      return FALLBACK_PROPERTIES.slice();
+    }
+
+    function saveLocalListings(items) {
+      try {
+        const slim = items.map((p) => ({
+          ...p,
+          videoUrl: typeof p.videoUrl === "string" && p.videoUrl.startsWith("data:") ? "" : (p.videoUrl || ""),
+          images: Array.isArray(p.images) ? p.images.filter((src) => typeof src === "string" && !src.startsWith("data:")).slice(0, 6) : [],
+        }));
+        localStorage.setItem(STORAGE_KEY_LISTINGS, JSON.stringify(slim));
+      } catch (e) {}
+    }
+
+    let PROPERTIES = loadLocalListings();
+    let STAFF_LIST = loadLocalStaff();
+    let selectedPhotoFiles = [];
+    let selectedVideoFile = null;
+    let isPropertiesFirestoreLive = false;
+    let isStaffFirestoreLive = false;
+    let currentSession = null;
+    let activeTx = "all";
+    let activeType = "all";
+    let activeProperty = null;
+    let highlightedPropertyId = null;
+    const cardSlideIdx = {};
+
+    function loadLocalStaff() {
+      try {
+        const raw = localStorage.getItem("deewania_sales_staff");
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (Array.isArray(parsed) && parsed.length) return parsed;
+        }
+      } catch (e) {}
+      return DEFAULT_STAFF.slice();
+    }
+    function saveLocalStaff() {
+      try { localStorage.setItem("deewania_sales_staff", JSON.stringify(STAFF_LIST)); } catch (e) {}
+    }
+
+    try {
+      const saved = sessionStorage.getItem("deewania_session");
+      if (saved) currentSession = JSON.parse(saved);
+    } catch (e) {}
+
+    function compressImageToBlob(file, maxW = 1000, quality = 0.72) {
+      return new Promise((resolve) => {
+        const reader = new FileReader();
+        reader.onload = () => {
+          const img = new Image();
+          img.onload = () => {
+            const scale = Math.min(1, maxW / img.width);
+            const canvas = document.createElement("canvas");
+            canvas.width = Math.round(img.width * scale);
+            canvas.height = Math.round(img.height * scale);
+            const ctx = canvas.getContext("2d");
+            ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+            canvas.toBlob((blob) => resolve(blob || file), "image/jpeg", quality);
+          };
+          img.onerror = () => resolve(file);
+          img.src = String(reader.result || "");
+        };
+        reader.onerror = () => resolve(file);
+        reader.readAsDataURL(file);
+      });
+    }
+
+    async function uploadMediaToVercelBlob(listingId, photoFiles, videoFile) {
+  const uploadOne = async (fileOrBlob, filename, contentType) => {
+    const res = await fetch('/api/upload', {
+      method: 'POST',
+      headers: {
+        'x-filename': `${listingId}/${filename}`,
+        'content-type': contentType || 'application/octet-stream',
+      },
+      body: fileOrBlob,
+    });
+    if (!res.ok) throw new Error('Upload failed');
+    const data = await res.json();
+    return data.url;
+  };
+
+  const imageUrls = [];
+  for (let i = 0; i < photoFiles.length; i++) {
+    const compressed = await compressImageToBlob(photoFiles[i]);
+    const url = await uploadOne(compressed, `image_${i}_${Date.now()}.jpg`, 'image/jpeg');
+    imageUrls.push(url);
+  }
+
+  let videoUrl = '';
+  if (videoFile) {
+    const ext = (videoFile.name.split('.').pop() || 'mp4').replace(/[^a-zA-Z0-9]/g, '');
+    videoUrl = await uploadOne(videoFile, `video_${Date.now()}.${ext}`, videoFile.type || 'video/mp4');
+  }
+
+  return { imageUrls, videoUrl };
+}
+
+    function getVideoEmbedHtml(url) {
+      if (!url) return "";
+      const clean = url.trim();
+      const yt = clean.match(/(?:youtube\.com\/watch\?v=|youtu\.be\/|youtube\.com\/shorts\/)([\w-]+)/i);
+      if (yt) return `<iframe class="w-full aspect-video" src="https://www.youtube.com/embed/${yt[1]}" allowfullscreen loading="lazy"></iframe>`;
+      return `<video class="w-full aspect-video" controls playsinline preload="metadata" src="${clean}"></video>`;
+    }
+
+    function getMapHref(item) {
+      if (item.mapUrl && item.mapUrl.trim()) return item.mapUrl.trim();
+      return `https://maps.google.com/?q=${encodeURIComponent((item.locationEn || "Bahrain") + " Bahrain")}`;
+    }
+
+    const gridEl = document.getElementById("listings-grid");
+    const emptyEl = document.getElementById("listings-empty");
+    const countBadgeEl = document.getElementById("live-count-badge");
+
+    function updateMetrics() {
+      const total = PROPERTIES.length;
+      const rent = PROPERTIES.filter((p) => p.tx === "rent").length;
+      const sale = PROPERTIES.filter((p) => p.tx === "sale").length;
+      document.getElementById("metric-total").textContent = total;
+      document.getElementById("metric-rent").textContent = rent;
+      document.getElementById("metric-sale").textContent = sale;
+      document.getElementById("contact-portfolio-summary").textContent = `${total} (${rent} Rent • ${sale} Sale)`;
+    }
+
+    function renderProperties() {
+      updateMetrics();
+      const filtered = PROPERTIES.filter((item) => (activeTx === "all" || item.tx === activeTx) && (activeType === "all" || item.type === activeType));
+      countBadgeEl.textContent = `Showing ${filtered.length} Listings | عرض ${filtered.length} عقار`;
+      gridEl.innerHTML = "";
+      if (filtered.length === 0) {
+        emptyEl.classList.remove("hidden");
+      } else {
+        emptyEl.classList.add("hidden");
+        filtered.forEach((item) => {
+          const typeInfo = TYPE_LABELS[item.type] || { en: "Property", ar: "عقار" };
+          const imgs = Array.isArray(item.images) && item.images.length ? item.images : [];
+          const idx = cardSlideIdx[item.id] || 0;
+          const activeImg = imgs.length ? imgs[idx % imgs.length] : "";
+          const hasVideo = Boolean(item.videoUrl && item.videoUrl.trim());
+          const staffPhone = (item.uploadedByPhone || "39459826").replace(/\D/g, "");
+          const staffLabel = item.uploadedBy ? `${item.uploadedBy} (${staffPhone})` : staffPhone;
+
+          const card = document.createElement("article");
+          card.id = `prop-card-${item.id}`;
+          card.className = `rounded-2xl border border-hairline bg-alabaster overflow-hidden flex flex-col justify-between gap-4 hover:border-royal/50 transition-colors cursor-pointer ${highlightedPropertyId === item.id ? "dw-new-highlight" : ""}`;
+          card.tabIndex = 0;
+          card.setAttribute("role", "button");
+          card.innerHTML = `
+            <div class="space-y-3">
+              ${activeImg ? `
+                <div class="relative h-44 bg-surface border-b border-hairline">
+                  <img src="${activeImg}" alt="${item.titleEn}" class="w-full h-full object-cover" />
+                  ${imgs.length > 1 ? `
+                    <button type="button" data-prev="${item.id}" class="card-nav-btn absolute left-2 top-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-surface/90 text-ink font-bold text-xs">‹</button>
+                    <button type="button" data-next="${item.id}" class="card-nav-btn absolute right-2 top-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-surface/90 text-ink font-bold text-xs">›</button>
+                  ` : ""}
+                  <span class="absolute bottom-2 left-2 px-2 py-0.5 rounded bg-ink/80 text-white text-[10px] font-bold">📷 ${imgs.length}${hasVideo ? " • ▶ Video" : ""}</span>
+                </div>
+              ` : hasVideo ? `<div class="border-b border-hairline bg-ink">${getVideoEmbedHtml(item.videoUrl)}</div>` : ""}
+
+              <div class="px-6 pt-2 space-y-3">
+                <div class="flex flex-wrap items-center justify-between gap-2 text-xs font-bold">
+                  <span class="${item.tx === "rent" ? "px-2.5 py-1 rounded-lg bg-bronze-soft text-ink border border-bronze/40" : "px-2.5 py-1 rounded-lg bg-royal/10 text-royal border border-royal/20"}">${item.statusEn} | ${item.statusAr}</span>
+                  <span class="text-muted">${typeInfo.en} | ${typeInfo.ar}</span>
+                </div>
+                <div class="space-y-1">
+                  <h3 class="en-text text-base font-bold text-ink leading-snug">${item.titleEn}</h3>
+                  <p class="ar-text text-sm font-bold text-royal leading-snug text-right">${item.titleAr}</p>
+                </div>
+                <div class="pt-2.5 border-t border-hairline space-y-1 text-xs text-muted">
+                  <p>📍 ${item.locationEn} | ${item.locationAr}</p>
+                  <p class="font-semibold text-ink">${item.specsEn} | ${item.specsAr}</p>
+                  <p class="text-[11px] text-royal font-semibold">📞 ${staffLabel}</p>
+                </div>
+              </div>
+            </div>
+            <div class="px-6 pb-6 pt-3.5 border-t border-hairline space-y-3">
+              <div class="flex flex-wrap items-baseline justify-between gap-2">
+                <span class="en-text text-sm sm:text-base font-extrabold text-ink">${item.priceEn}</span>
+                <span class="ar-text text-xs sm:text-sm font-bold text-royal">${item.priceAr}</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <button type="button" class="drawer-open-btn flex-1 px-4 py-2.5 rounded-xl bg-surface border border-hairline hover:border-royal hover:text-royal text-ink text-xs font-bold transition-colors">View Full Details | التفاصيل الكاملة</button>
+                ${item.mapUrl ? `<a href="${item.mapUrl}" target="_blank" rel="noopener noreferrer" class="map-link-btn px-3 py-2.5 rounded-xl border border-royal text-royal hover:bg-royal hover:text-white text-xs font-bold">📍 Map</a>` : ""}
+              </div>
+            </div>
+          `;
+
+          card.querySelectorAll(".card-nav-btn").forEach((btn) => btn.addEventListener("click", (e) => {
+            e.stopPropagation();
+            const id = btn.dataset.prev || btn.dataset.next;
+            const len = imgs.length || 1;
+            cardSlideIdx[id] = btn.dataset.prev ? (idx - 1 + len) % len : (idx + 1) % len;
+            renderProperties();
+          }));
+          card.querySelectorAll(".map-link-btn").forEach((a) => a.addEventListener("click", (e) => e.stopPropagation()));
+          card.addEventListener("click", () => openDrawer(item));
+          card.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openDrawer(item); } });
+          gridEl.appendChild(card);
+        });
+      }
+      if (currentSession?.role === "admin") renderAdminListings();
+    }
+
+    onSnapshot(query(collection(db, "properties"), orderBy("createdAt", "desc")), (snap) => {
+      if (!snap.empty) {
+        isPropertiesFirestoreLive = true;
+        PROPERTIES = snap.docs.map((d) => ({ id: d.id, ...d.data() }));
+        saveLocalListings(PROPERTIES);
+      }
+      renderProperties();
+    }, () => {
+      isPropertiesFirestoreLive = false;
+      renderProperties();
+    });
+
+    onSnapshot(collection(db, "staff"), (snap) => {
+      if (!snap.empty) {
+        isStaffFirestoreLive = true;
+        STAFF_LIST = snap.docs.map((d) => ({ id: d.id, ...d.data() }));
+        saveLocalStaff();
+        if (currentSession?.role === "admin") renderStaffDirectory();
+      }
+    }, () => {
+      isStaffFirestoreLive = false;
+    });
+
+    document.querySelectorAll(".tx-filter-btn").forEach((btn) => btn.addEventListener("click", () => {
+      activeTx = btn.dataset.tx || "all";
+      document.querySelectorAll(".tx-filter-btn").forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
+      renderProperties();
+    }));
+    document.querySelectorAll(".type-filter-btn").forEach((btn) => btn.addEventListener("click", () => {
+      activeType = btn.dataset.type || "all";
+      document.querySelectorAll(".type-filter-btn").forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
+      renderProperties();
+    }));
+    document.getElementById("reset-filters-btn")?.addEventListener("click", () => {
+      activeTx = "all"; activeType = "all";
+      document.querySelectorAll(".tx-filter-btn").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.tx === "all")));
+      document.querySelectorAll(".type-filter-btn").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.type === "all")));
+      renderProperties();
+    });
+
+    const drawer = document.getElementById("listing-drawer");
+    const drawerDeleteBtn = document.getElementById("drawer-delete-btn");
+    let drawerMediaSlides = [];
+    let drawerMediaIndex = 0;
+
+    function renderDrawerMedia() {
+      const galleryEl = document.getElementById("drawer-gallery");
+      if (!galleryEl) return;
+
+      if (!drawerMediaSlides.length) {
+        galleryEl.innerHTML = '<div class="rounded-xl border border-hairline bg-alabaster p-8 text-center text-sm text-muted">No photos or video available | لا توجد صور أو فيديو</div>';
+        return;
+      }
+
+      const slide = drawerMediaSlides[drawerMediaIndex];
+      const mediaContent = slide.type === "video"
+        ? getVideoEmbedHtml(slide.src)
+        : `<img src="${slide.src}" alt="Property photo ${drawerMediaIndex + 1}" class="block w-full h-56 sm:h-72 object-cover" />`;
+
+      galleryEl.innerHTML = `
+        <div class="relative overflow-hidden rounded-xl border border-hairline bg-ink">
+          ${mediaContent}
+          ${drawerMediaSlides.length > 1 ? `
+            <button type="button" id="drawer-media-prev" aria-label="Previous media" class="absolute left-3 top-1/2 -translate-y-1/2 z-10 w-10 h-10 rounded-full border border-red-400 bg-black/75 text-white text-2xl font-bold shadow-lg hover:bg-red-700 hover:shadow-red-500/60 transition">‹</button>
+            <button type="button" id="drawer-media-next" aria-label="Next media" class="absolute right-3 top-1/2 -translate-y-1/2 z-10 w-10 h-10 rounded-full border border-red-400 bg-black/75 text-white text-2xl font-bold shadow-lg hover:bg-red-700 hover:shadow-red-500/60 transition">›</button>
+          ` : ""}
+        </div>
+        <div class="flex items-center justify-between gap-3 text-xs text-muted">
+          <span>${slide.type === "video" ? "Property Video | فيديو العقار" : "Property Photo | صورة العقار"}</span>
+          <span class="font-bold text-ink">${drawerMediaIndex + 1} / ${drawerMediaSlides.length}</span>
+        </div>
+        ${drawerMediaSlides.length > 1 ? `
+          <div class="grid grid-cols-4 sm:grid-cols-6 gap-2">
+            ${drawerMediaSlides.map((media, index) => `
+              <button type="button" data-drawer-media-index="${index}" aria-label="Show media ${index + 1}" class="relative overflow-hidden rounded-lg border-2 ${index === drawerMediaIndex ? "border-red-500 shadow-[0_0_12px_rgba(239,68,68,0.65)]" : "border-hairline opacity-75 hover:opacity-100"} h-16 bg-ink">
+                ${media.type === "image"
+                  ? `<img src="${media.src}" alt="Thumbnail ${index + 1}" class="w-full h-full object-cover" />`
+                  : '<span class="flex w-full h-full items-center justify-center text-white text-xl">▶</span>'}
+              </button>
+            `).join("")}
+          </div>
+        ` : ""}
+      `;
+
+      document.getElementById("drawer-media-prev")?.addEventListener("click", () => {
+        drawerMediaIndex = (drawerMediaIndex - 1 + drawerMediaSlides.length) % drawerMediaSlides.length;
+        renderDrawerMedia();
+      });
+      document.getElementById("drawer-media-next")?.addEventListener("click", () => {
+        drawerMediaIndex = (drawerMediaIndex + 1) % drawerMediaSlides.length;
+        renderDrawerMedia();
+      });
+      galleryEl.querySelectorAll("[data-drawer-media-index]").forEach((button) => {
+        button.addEventListener("click", () => {
+          drawerMediaIndex = Number(button.dataset.drawerMediaIndex);
+          renderDrawerMedia();
+        });
+      });
+    }
+
+    function openDrawer(item) {
+      activeProperty = item;
+      const typeInfo = TYPE_LABELS[item.type] || { en: "Property", ar: "عقار" };
+      const imgs = Array.isArray(item.images) ? item.images.filter(Boolean) : [];
+      const phone = (item.uploadedByPhone || "39459826").replace(/\D/g, "");
+      const staffName = item.uploadedBy || "Sales Team";
+
+      document.getElementById("drawer-tx-tag").textContent = `${item.statusEn} | ${item.statusAr} • ${typeInfo.en} | ${typeInfo.ar}`;
+      document.getElementById("drawer-title-en").textContent = item.titleEn;
+      document.getElementById("drawer-title-ar").textContent = item.titleAr;
+
+      drawerMediaSlides = imgs.map((src) => ({ type: "image", src }));
+      if (typeof item.videoUrl === "string" && item.videoUrl.trim()) {
+        drawerMediaSlides.push({ type: "video", src: item.videoUrl.trim() });
+      }
+      drawerMediaIndex = 0;
+      renderDrawerMedia();
+
+      // The media slider now displays photos and video together in one gallery.
+      document.getElementById("drawer-video-wrap")?.classList.add("hidden");
+      const oldVideoBox = document.getElementById("drawer-video-box");
+      if (oldVideoBox) oldVideoBox.innerHTML = "";
+
+      document.getElementById("drawer-price-box").innerHTML = `<span class="en-text text-base font-extrabold text-ink">${item.priceEn}</span><span class="ar-text text-base font-bold text-royal">${item.priceAr}</span>`;
+      document.getElementById("drawer-desc-en").textContent = item.descriptionEn || `${item.titleEn} — ${item.specsEn}`;
+      document.getElementById("drawer-desc-ar").textContent = item.descriptionAr || `${item.titleAr} — ${item.specsAr}`;
+
+      const rows = [
+        ["Location | الموقع", `${item.locationEn} | ${item.locationAr}`],
+        ["Specifications | المواصفات", `${item.specsEn} | ${item.specsAr}`],
+        ["Company | الشركة", `${COMPANY_NAME_EN} | ${COMPANY_NAME_AR}`],
+        ["Sales Staff & Number | الموظف ورقم التواصل", `${staffName} • +973 ${phone}`],
+      ];
+      document.getElementById("drawer-specs").innerHTML = rows.map(([dt, dd]) => `<div class="py-3 space-y-1"><dt class="text-xs font-semibold text-muted">${dt}</dt><dd class="text-xs sm:text-sm font-bold text-ink">${dd}</dd></div>`).join("");
+
+      document.getElementById("drawer-staff-contact").textContent = `Sales Staff: ${staffName} • +973 ${phone}`;
+      document.getElementById("drawer-call-link").href = `tel:+973${phone}`;
+      document.getElementById("drawer-wa-link").href = `https://wa.me/973${phone}?text=${encodeURIComponent(`Inquiry for ${COMPANY_NAME_EN}: ${item.titleEn} (${item.priceEn})`)}`;
+
+      const mapLink = document.getElementById("drawer-map-link");
+      mapLink.href = getMapHref(item);
+      mapLink.classList.remove("hidden");
+
+      const canDelete = currentSession && (currentSession.role === "admin" || item.uploadedByPhone === currentSession.identifier);
+      drawerDeleteBtn.classList.toggle("hidden", !canDelete);
+      drawer.classList.remove("hidden");
+    }
+
+    const closeDrawer = () => {
+      drawer.classList.add("hidden");
+      // Stop any video that may be playing when the drawer is closed.
+      const galleryEl = document.getElementById("drawer-gallery");
+      if (galleryEl) galleryEl.innerHTML = "";
+    };
+    document.getElementById("close-drawer")?.addEventListener("click", closeDrawer);
+    drawer?.addEventListener("click", (e) => { if (e.target === drawer) closeDrawer(); });
+    drawerDeleteBtn?.addEventListener("click", async () => {
+      if (!activeProperty || !currentSession) return;
+      await deletePropertyById(activeProperty.id);
+      closeDrawer();
+    });
+    document.getElementById("drawer-inquire-btn")?.addEventListener("click", () => {
+      closeDrawer();
+      if (activeProperty) {
+        document.getElementById("inq-type").value = activeProperty.tx === "rent" ? "rent" : "sale";
+        document.getElementById("inq-message").value = `${activeProperty.titleEn} | ${activeProperty.titleAr} (${activeProperty.priceEn} | ${activeProperty.priceAr}) — Sales Staff: ${activeProperty.uploadedBy || ""} (${activeProperty.uploadedByPhone || ""})`;
+      }
+      document.getElementById("contact").scrollIntoView({ behavior: "smooth" });
+    });
+
+    async function deletePropertyById(id) {
+      if (isPropertiesFirestoreLive) {
+        try { await deleteDoc(doc(db, "properties", id)); return; } catch (e) {}
+      }
+      PROPERTIES = PROPERTIES.filter((p) => p.id !== id);
+      saveLocalListings(PROPERTIES);
+      renderProperties();
+    }
+
+    const portalModal = document.getElementById("portal-modal");
+    const portalScrollBody = document.getElementById("portal-scroll-body");
+    const tabManageBtn = document.getElementById("tab-btn-manage");
+    const tabStaffBtn = document.getElementById("tab-btn-staff");
+    const staffInfoBox = document.getElementById("portal-staff-info-box");
+    const staffInfoText = document.getElementById("portal-staff-info-text");
+
+    function switchPortalTab(tab) {
+      document.querySelectorAll(".portal-tab-btn").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.tab === tab)));
+      const isAdmin = currentSession?.role === "admin";
+      document.getElementById("portal-tab-upload").classList.toggle("hidden", isAdmin || tab !== "upload");
+      document.getElementById("portal-tab-manage").classList.toggle("hidden", !isAdmin || tab !== "manage");
+      document.getElementById("portal-tab-staff").classList.toggle("hidden", !isAdmin || tab !== "staff");
+      if (isAdmin && tab === "manage") renderAdminListings();
+      if (isAdmin && tab === "staff") renderStaffDirectory();
+    }
+
+    function syncPortalUI() {
+      const loggedIn = Boolean(currentSession);
+      document.getElementById("portal-login-view").classList.toggle("hidden", loggedIn);
+      document.getElementById("portal-dashboard-view").classList.toggle("hidden", !loggedIn);
+      document.getElementById("portal-logout-btn").classList.toggle("hidden", !loggedIn);
+      document.getElementById("portal-user-badge").classList.toggle("hidden", !loggedIn);
+      if (loggedIn) {
+        const isAdmin = currentSession.role === "admin";
+        document.getElementById("portal-user-badge").textContent = isAdmin
+          ? `${currentSession.name} (Admin — Manage All Listings & Staff)`
+          : `${currentSession.name} • ${currentSession.identifier} (Sales Staff — Upload Properties)`;
+        staffInfoBox.classList.remove("hidden");
+        staffInfoText.textContent = isAdmin ? `${currentSession.name} • Admin Control` : `${currentSession.name} • ${currentSession.identifier}`;
+        tabManageBtn.classList.toggle("hidden", !isAdmin);
+        tabStaffBtn.classList.toggle("hidden", !isAdmin);
+        switchPortalTab(isAdmin ? "manage" : "upload");
+      } else {
+        tabManageBtn.classList.add("hidden");
+        tabStaffBtn.classList.add("hidden");
+      }
+    }
+
+    function renderAdminListings() {
+      const listEl = document.getElementById("admin-listings-list");
+      const filterType = document.getElementById("admin-filter-type")?.value || "all";
+      const rows = PROPERTIES.filter((p) => filterType === "all" || p.type === filterType);
+      if (!rows.length) {
+        listEl.innerHTML = `<div class="p-6 text-center text-xs text-muted">No listings in this category.</div>`;
+        return;
+      }
+      listEl.innerHTML = rows.map((p) => {
+        const t = TYPE_LABELS[p.type] || { en: p.type, ar: "" };
+        return `
+          <div class="p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs">
+            <div class="space-y-1 min-w-0">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="px-2 py-0.5 rounded bg-royal/10 text-royal font-bold">${p.tx.toUpperCase()}</span>
+                <span class="px-2 py-0.5 rounded bg-alabaster border border-hairline font-semibold text-ink">${t.en}</span>
+                <span class="font-bold text-ink">${p.titleEn}</span>
+              </div>
+              <p class="text-muted">${p.locationEn} • <strong class="text-ink">${p.priceEn}</strong> • Uploaded by: <strong class="text-royal">${p.uploadedBy || "Unknown"} (${p.uploadedByPhone || ""})</strong></p>
+            </div>
+            <div class="flex items-center gap-2 shrink-0">
+              <button type="button" data-edit-prop="${p.id}" class="px-3 py-1.5 rounded-lg border border-royal text-royal hover:bg-royal hover:text-white font-bold">Edit</button>
+              <button type="button" data-del-prop="${p.id}" class="px-3 py-1.5 rounded-lg border border-red-600 text-red-700 hover:bg-red-50 font-bold">Delete</button>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      listEl.querySelectorAll("[data-edit-prop]").forEach((btn) => btn.addEventListener("click", () => {
+        const prop = PROPERTIES.find((x) => x.id === btn.dataset.editProp);
+        if (!prop) return;
+        document.getElementById("edit-prop-id").value = prop.id;
+        document.getElementById("edit-prop-tx").value = prop.tx || "sale";
+        document.getElementById("edit-prop-type").value = prop.type || "apartments";
+        document.getElementById("edit-prop-title-en").value = prop.titleEn || "";
+        document.getElementById("edit-prop-title-ar").value = prop.titleAr || "";
+        document.getElementById("edit-prop-loc-en").value = prop.locationEn || "";
+        document.getElementById("edit-prop-specs-en").value = prop.specsEn || "";
+        document.getElementById("edit-prop-price-en").value = prop.priceEn || "";
+        document.getElementById("edit-prop-map-url").value = prop.mapUrl || "";
+        document.getElementById("edit-prop-desc-en").value = prop.descriptionEn || "";
+
+        const editForm = document.getElementById("admin-edit-listing-form");
+        editForm.classList.remove("hidden");
+        portalScrollBody?.scrollTo({ top: 0, behavior: "smooth" });
+        editForm.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        setTimeout(() => document.getElementById("edit-prop-title-en")?.focus(), 180);
+      }));
+
+      listEl.querySelectorAll("[data-del-prop]").forEach((btn) => btn.addEventListener("click", async () => {
+        await deletePropertyById(btn.dataset.delProp);
+      }));
+    }
+
+    document.getElementById("admin-filter-type")?.addEventListener("change", renderAdminListings);
+    document.getElementById("cancel-edit-listing")?.addEventListener("click", () => document.getElementById("admin-edit-listing-form").classList.add("hidden"));
+
+    document.getElementById("admin-edit-listing-form")?.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const id = document.getElementById("edit-prop-id").value;
+      const tx = document.getElementById("edit-prop-tx").value;
+      const titleEn = document.getElementById("edit-prop-title-en").value.trim();
+      const titleAr = document.getElementById("edit-prop-title-ar").value.trim() || titleEn;
+      const locationEn = document.getElementById("edit-prop-loc-en").value.trim();
+      const specsEn = document.getElementById("edit-prop-specs-en").value.trim();
+      const priceEn = document.getElementById("edit-prop-price-en").value.trim();
+      const patch = {
+        tx,
+        type: document.getElementById("edit-prop-type").value,
+        titleEn,
+        titleAr,
+        locationEn,
+        locationAr: locationEn,
+        specsEn,
+        specsAr: specsEn,
+        priceEn,
+        priceAr: priceEn,
+        statusEn: tx === "rent" ? "For Rent" : "For Sale",
+        statusAr: tx === "rent" ? "للإيجار" : "للبيع",
+        mapUrl: document.getElementById("edit-prop-map-url").value.trim(),
+        descriptionEn: document.getElementById("edit-prop-desc-en").value.trim(),
+      };
+      if (isPropertiesFirestoreLive) {
+        try { await updateDoc(doc(db, "properties", id), patch); } catch (err) {}
+      }
+      PROPERTIES = PROPERTIES.map((p) => (p.id === id ? { ...p, ...patch } : p));
+      saveLocalListings(PROPERTIES);
+      e.target.classList.add("hidden");
+      renderProperties();
+    });
+
+    function resetStaffForm() {
+      document.getElementById("staff-edit-doc-id").value = "";
+      document.getElementById("staff-name-input").value = "";
+      document.getElementById("staff-phone-input").value = "";
+      document.getElementById("staff-form-title").textContent = "Add New Sales Staff | إضافة موظف مبيعات جديد";
+      document.getElementById("staff-submit-btn").textContent = "Add Staff Account | إنشاء حساب الموظف";
+      document.getElementById("cancel-edit-staff").classList.add("hidden");
+    }
+    document.getElementById("cancel-edit-staff")?.addEventListener("click", resetStaffForm);
+
+    function renderStaffDirectory() {
+      const listEl = document.getElementById("staff-list");
+      listEl.innerHTML = STAFF_LIST.map((s) => `
+        <div class="px-4 py-3 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs">
+          <div>
+            <p class="font-bold text-ink">${s.name}</p>
+            <p class="text-muted">Login Username (Phone): <strong class="text-ink">${s.phone}</strong> • Password: <strong class="text-ink">Deewania@2027</strong></p>
+          </div>
+          <div class="flex items-center gap-2 shrink-0">
+            <button type="button" data-edit-staff="${s.id}" class="px-3 py-1.5 rounded-lg border border-royal text-royal hover:bg-royal hover:text-white font-bold">Edit</button>
+            <button type="button" data-del-staff="${s.id}" class="px-3 py-1.5 rounded-lg border border-red-600 text-red-700 hover:bg-red-50 font-bold">Delete</button>
+          </div>
+        </div>
+      `).join("");
+
+      listEl.querySelectorAll("[data-edit-staff]").forEach((btn) => btn.addEventListener("click", () => {
+        const staff = STAFF_LIST.find((x) => x.id === btn.dataset.editStaff);
+        if (!staff) return;
+        document.getElementById("staff-edit-doc-id").value = staff.id;
+        document.getElementById("staff-name-input").value = staff.name;
+        document.getElementById("staff-phone-input").value = staff.phone;
+        document.getElementById("staff-form-title").textContent = "Edit Sales Staff | تعديل بيانات الموظف";
+        document.getElementById("staff-submit-btn").textContent = "Save Staff Changes | حفظ تعديل الموظف";
+        document.getElementById("cancel-edit-staff").classList.remove("hidden");
+      }));
+
+      listEl.querySelectorAll("[data-del-staff]").forEach((btn) => btn.addEventListener("click", async () => {
+        const id = btn.dataset.delStaff;
+        if (isStaffFirestoreLive) {
+          try { await deleteDoc(doc(db, "staff", id)); } catch (err) {}
+        }
+        STAFF_LIST = STAFF_LIST.filter((s) => s.id !== id);
+        saveLocalStaff();
+        renderStaffDirectory();
+      }));
+    }
+
+    document.getElementById("staff-form")?.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const editId = document.getElementById("staff-edit-doc-id").value;
+      const name = document.getElementById("staff-name-input").value.trim();
+      const phone = document.getElementById("staff-phone-input").value.replace(/\D/g, "");
+      if (!name || phone.length < 8) return;
+
+      const statusEl = document.getElementById("staff-status");
+      if (editId) {
+        if (isStaffFirestoreLive) {
+          try { await updateDoc(doc(db, "staff", editId), { name, phone }); } catch (err) {}
+        }
+        STAFF_LIST = STAFF_LIST.map((s) => (s.id === editId ? { ...s, name, phone } : s));
+        statusEl.textContent = "Staff account updated. | تم تحديث حساب الموظف.";
+      } else {
+        let newId = `staff-${Date.now()}`;
+        if (isStaffFirestoreLive) {
+          try {
+            const ref = await addDoc(collection(db, "staff"), { name, phone, createdAt: serverTimestamp() });
+            newId = ref.id;
+          } catch (err) {}
+        }
+        STAFF_LIST.push({ id: newId, name, phone });
+        statusEl.textContent = "New staff account created. | تم إنشاء حساب موظف جديد.";
+      }
+      saveLocalStaff();
+      resetStaffForm();
+      renderStaffDirectory();
+      statusEl.classList.remove("hidden");
+      setTimeout(() => statusEl.classList.add("hidden"), 3000);
+    });
+
+    const openPortal = () => {
+      document.getElementById("mobile-menu")?.classList.add("hidden");
+      syncPortalUI();
+      portalModal.classList.remove("hidden");
+      portalScrollBody?.scrollTo({ top: 0 });
+    };
+    document.getElementById("header-login-btn")?.addEventListener("click", openPortal);
+    document.getElementById("mobile-login-btn")?.addEventListener("click", openPortal);
+    document.getElementById("close-portal-modal")?.addEventListener("click", () => portalModal.classList.add("hidden"));
+    portalModal?.addEventListener("click", (e) => { if (e.target === portalModal) portalModal.classList.add("hidden"); });
+    document.querySelectorAll(".portal-tab-btn").forEach((btn) => btn.addEventListener("click", () => switchPortalTab(btn.dataset.tab)));
+
+    document.getElementById("portal-login-form")?.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const errEl = document.getElementById("login-error");
+      errEl.classList.add("hidden");
+      const rawUser = document.getElementById("login-username").value.trim();
+      const password = document.getElementById("login-password").value;
+
+      if (rawUser.toLowerCase() === ADMIN_CREDENTIALS.username && password === ADMIN_CREDENTIALS.password) {
+        currentSession = { role: "admin", name: ADMIN_CREDENTIALS.name, identifier: "admin" };
+      } else {
+        const cleanPhone = rawUser.replace(/\D/g, "");
+        const staff = STAFF_LIST.find((s) => String(s.phone).replace(/\D/g, "") === cleanPhone);
+        if (staff && password === STAFF_COMMON_PASSWORD) {
+          currentSession = { role: "sales", name: staff.name, identifier: staff.phone };
+        } else {
+          errEl.textContent = "Invalid username/phone or password. | اسم المستخدم أو كلمة المرور غير صحيحة.";
+          errEl.classList.remove("hidden");
+          return;
+        }
+      }
+      sessionStorage.setItem("deewania_session", JSON.stringify(currentSession));
+      e.target.reset();
+      syncPortalUI();
+    });
+
+    document.getElementById("portal-logout-btn")?.addEventListener("click", () => {
+      currentSession = null;
+      sessionStorage.removeItem("deewania_session");
+      syncPortalUI();
+    });
+
+    document.getElementById("up-photo-files")?.addEventListener("change", (e) => {
+      selectedPhotoFiles = Array.from(e.target.files || []).slice(0, 6);
+      document.getElementById("up-photo-count").textContent = `${selectedPhotoFiles.length} selected`;
+    });
+
+    document.getElementById("up-video-file")?.addEventListener("change", (e) => {
+      const file = (e.target.files && e.target.files[0]) || null;
+      const statusEl = document.getElementById("upload-status");
+      if (file && file.size > MAX_VIDEO_BYTES) {
+        e.target.value = "";
+        selectedVideoFile = null;
+        document.getElementById("up-video-name").textContent = "None";
+        statusEl.textContent = "Video must be 25 MB or smaller. | يجب أن يكون حجم الفيديو 25 ميجابايت أو أقل.";
+        statusEl.classList.remove("hidden");
+        return;
+      }
+      statusEl.classList.add("hidden");
+      selectedVideoFile = file;
+      document.getElementById("up-video-name").textContent = file ? file.name : "None";
+    });
+
+    document.getElementById("upload-property-form")?.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      if (!currentSession || currentSession.role !== "sales") return;
+
+      const statusEl = document.getElementById("upload-status");
+      const publishBtn = document.getElementById("publish-listing-btn");
+      publishBtn.disabled = true;
+      statusEl.textContent = HAS_REAL_FIREBASE_CONFIG ? "Uploading media to cloud..." : "Publishing listing...";
+      statusEl.classList.remove("hidden");
+
+      const tx = document.getElementById("up-tx").value;
+      const type = document.getElementById("up-type").value;
+      const titleEn = document.getElementById("up-title-en").value.trim();
+      const locEn = document.getElementById("up-loc-en").value.trim();
+      const specsEn = document.getElementById("up-specs-en").value.trim();
+      const priceEn = document.getElementById("up-price-en").value.trim();
+      const descriptionEn = document.getElementById("up-desc-en").value.trim();
+      const descriptionAr = document.getElementById("up-desc-ar").value.trim() || descriptionEn;
+
+      const draftId = `prop-${Date.now()}`;
+      let images = []
+      let videoUrl = "";
+
+      if (selectedPhotoFiles.length || selectedVideoFile) {
+        try {
+          statusEl.textContent = "Uploading media to Vercel Blob...";
+          const uploaded = await uploadMediaToVercelBlob(draftId, selectedPhotoFiles, selectedVideoFile);
+          images = uploaded.imageUrls;
+          videoUrl = uploaded.videoUrl;
+        } catch (err) {
+          statusEl.textContent = "Media upload failed. Check Vercel Blob connection.";
+          publishBtn.disabled = false;
+          return;
+        }
+      }
+      const newListing = {
+        tx,
+        type,
+        titleEn,
+        titleAr: document.getElementById("up-title-ar").value.trim() || titleEn,
+        locationEn: locEn,
+        locationAr: document.getElementById("up-loc-ar").value.trim() || locEn,
+        specsEn,
+        specsAr: document.getElementById("up-specs-ar").value.trim() || specsEn,
+        priceEn,
+        priceAr: document.getElementById("up-price-ar").value.trim() || priceEn,
+        statusEn: tx === "rent" ? "For Rent" : "For Sale",
+        statusAr: tx === "rent" ? "للإيجار" : "للبيع",
+        mapUrl: document.getElementById("up-map-url").value.trim(),
+        videoUrl,
+        images,
+        descriptionEn,
+        descriptionAr,
+        uploadedBy: currentSession.name,
+        uploadedByPhone: currentSession.identifier,
+      };
+
+      let createdId = draftId;
+      let savedToCloud = false;
+      if (HAS_REAL_FIREBASE_CONFIG) {
+        try {
+          const docRef = await addDoc(collection(db, "properties"), { ...newListing, createdAt: serverTimestamp() });
+          createdId = docRef.id;
+          savedToCloud = true;
+        } catch (err) {
+          savedToCloud = false;
+        }
+      }
+
+      if (!savedToCloud) {
+        PROPERTIES.unshift({ id: createdId, ...newListing });
+        saveLocalListings(PROPERTIES);
+      }
+
+      selectedPhotoFiles = [];
+      selectedVideoFile = null;
+      document.getElementById("up-photo-count").textContent = "0 selected";
+      document.getElementById("up-video-name").textContent = "None";
+      statusEl.classList.add("hidden");
+      e.target.reset();
+      publishBtn.disabled = false;
+
+      activeTx = "all";
+      activeType = "all";
+      highlightedPropertyId = createdId;
+      document.querySelectorAll(".tx-filter-btn").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.tx === "all")));
+      document.querySelectorAll(".type-filter-btn").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.type === "all")));
+
+      renderProperties();
+      portalModal.classList.add("hidden");
+
+      const targetCard = document.getElementById(`prop-card-${createdId}`);
+      if (targetCard) {
+        targetCard.classList.add("dw-visible");
+        targetCard.scrollIntoView({ behavior: "smooth", block: "center" });
+      } else {
+        document.getElementById("properties")?.scrollIntoView({ behavior: "smooth" });
+      }
+      setTimeout(() => {
+        highlightedPropertyId = null;
+        document.getElementById(`prop-card-${createdId}`)?.classList.remove("dw-new-highlight");
+      }, 4500);
+    });
+
+    const mobileBtn = document.getElementById("mobile-menu-btn");
+    const mobileMenu = document.getElementById("mobile-menu");
+    mobileBtn?.addEventListener("click", () => {
+      const hidden = mobileMenu.classList.toggle("hidden");
+      mobileBtn.setAttribute("aria-expanded", String(!hidden));
+    });
+    document.querySelectorAll(".mobile-link").forEach((l) => l.addEventListener("click", () => {
+      mobileMenu.classList.add("hidden");
+      mobileBtn.setAttribute("aria-expanded", "false");
+    }));
+
+    const videoModal = document.getElementById("video-modal");
+    ["hero-open-video", "card-open-video"].forEach((id) => document.getElementById(id)?.addEventListener("click", () => videoModal.classList.remove("hidden")));
+    ["close-video-modal", "video-close-btn"].forEach((id) => document.getElementById(id)?.addEventListener("click", () => videoModal.classList.add("hidden")));
+    videoModal?.addEventListener("click", (e) => { if (e.target === videoModal) videoModal.classList.add("hidden"); });
+
+    const form = document.getElementById("inquiry-form");
+    const confirmation = document.getElementById("inquiry-confirmation");
+    const setError = (id, msg) => { const el = document.getElementById(id); if (el) { el.textContent = msg || ""; el.classList.toggle("hidden", !msg); } };
+    form?.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const name = document.getElementById("inq-name").value.trim();
+      const phone = document.getElementById("inq-phone").value.trim();
+      const typeSelect = document.getElementById("inq-type");
+      const typeText = typeSelect.options[typeSelect.selectedIndex].text;
+      const message = document.getElementById("inq-message").value.trim();
+      let valid = true;
+      if (name.length < 2) { setError("err-name", "Please enter your full name. | يرجى إدخال الاسم الكامل."); valid = false; } else setError("err-name", "");
+      if (phone.replace(/\D/g, "").length < 8) { setError("err-phone", "Please enter a valid phone number. | يرجى إدخال رقم هاتف صحيح."); valid = false; } else setError("err-phone", "");
+      if (message.length < 5) { setError("err-message", "Please enter your message. | يرجى كتابة تفاصيل الاستفسار."); valid = false; } else setError("err-message", "");
+      if (!valid) return;
+      const btn = form.querySelector('button[type="submit"]');
+      btn.disabled = true;
+      try {
+        const fd = new FormData(form);
+        fd.set("category", typeText);
+        const res = await fetch("https://api.web3forms.com/submit", { method: "POST", body: fd });
+        const data = await res.json();
+        if (!data.success) throw new Error("Failed");
+        document.getElementById("confirmation-details").textContent = `Thank you, ${name} (${typeText}). Your inquiry has been sent. | شكراً لك يا ${name}، تم إرسال استفسارك بنجاح.`;
+        form.classList.add("hidden");
+        confirmation.classList.remove("hidden");
+      } catch (err) {
+        setError("err-message", "Could not send right now. Please try again. | تعذر الإرسال حالياً، يرجى المحاولة مرة أخرى.");
+      } finally {
+        btn.disabled = false;
+      }
+    });
+    document.getElementById("confirmation-reset")?.addEventListener("click", () => { form.reset(); confirmation.classList.add("hidden"); form.classList.remove("hidden"); });
+
+    syncPortalUI();
+    renderProperties();
+  </script>
+
+  <script id="deewania-scroll-motion">
+    (function () {
+      "use strict";
+      try {
+        if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+        if (!("IntersectionObserver" in window)) return;
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) { entry.target.classList.add("dw-visible"); observer.unobserve(entry.target); }
+          });
+        }, { threshold: 0.12, rootMargin: "0px 0px -45px 0px" });
+        function reveal(root) {
+          if (!root || !root.querySelectorAll) return;
+          root.querySelectorAll("main > section, main section h2, main section .grid > *, main section article, main section .rounded-2xl.border, main section .rounded-xl.border").forEach((el, i) => {
+            if (el.classList.contains("dw-visible") || el.classList.contains("dw-reveal")) return;
+            el.classList.add("dw-reveal");
+            if (el.matches("main section .grid > *")) el.style.setProperty("--dw-delay", Math.min(i % 4, 3) * 85 + "ms");
+            observer.observe(el);
+          });
+        }
+        const start = () => {
+          reveal(document);
+          const grid = document.getElementById("listings-grid");
+          if (grid && "MutationObserver" in window) new MutationObserver(() => reveal(grid)).observe(grid, { childList: true, subtree: true });
+        };
+        if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start, { once: true }); else start();
+      } catch (e) {}
+    })();
+  </script>
+</body>
+</html>
